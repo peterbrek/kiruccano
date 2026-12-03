@@ -1386,6 +1386,106 @@
       "link": "https://nemzetilovasszinhaz.hu/diotoro/",
       "kep": "https://nemzetilovasszinhaz.hu/wp-content/uploads/2026/08/Diotoro-web.webp",
       "kepForras": "Nemzeti Lovas Színház"
+    },
+    {
+      "id": "advent-dunakeszi",
+      "cim": "Advent Dunakeszin",
+      "tipus": "unnep",
+      "unnep": "advent",
+      "hely": "Katonadomb, Dunakeszi",
+      "terkep": "2120 Dunakeszi, Katonadomb",
+      "megye": true,
+      "kint": true,
+      "rovid": "Hétvégenként adventi vásár, jégpálya, gyertyagyújtások és gyerekprogramok a dunakeszi Katonadombon.",
+      "leiras": "A programban Mikulás-előadás és gyerekkoncert is szerepel. December 5-én 16:00–19:00 között, december 11-én 16:00-tól vannak programok.",
+      "idopontok": [
+        "2026-12-05 16:00",
+        "2026-12-06",
+        "2026-12-11 16:00",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "link": "https://www.programturizmus.hu/ajanlat-advent-dunakeszi.html",
+      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/25387-advent-dunakeszi-150223.jpg",
+      "kepForras": "programturizmus.hu"
+    },
+    {
+      "id": "advent-ujpest",
+      "cim": "Újpesti Adventi Vásár",
+      "tipus": "unnep",
+      "unnep": "advent",
+      "hely": "Szent István tér, Újpest",
+      "terkep": "1043 Budapest, Szent István tér",
+      "kint": true,
+      "rovid": "Adventi vásár Újpest főterén, a Szent István téren.",
+      "tol": "2026-11-28",
+      "ig": "2026-12-23",
+      "megj": "A programok részletei a forrásoldalon.",
+      "link": "https://www.programturizmus.hu/ajanlat-ujpesti-adventi-vasar.html"
+    },
+    {
+      "id": "advent-rakosmente",
+      "cim": "Advent Rákosmentén",
+      "tipus": "unnep",
+      "unnep": "advent",
+      "hely": "Fő tér, Rákosmente",
+      "terkep": "Budapest XVII. kerület, Fő tér",
+      "kint": true,
+      "rovid": "Adventi programok a XVII. kerület Fő terén.",
+      "tol": "2026-11-28",
+      "ig": "2026-12-20",
+      "megj": "A programok részletei a forrásoldalon.",
+      "link": "https://www.programturizmus.hu/ajanlat-advent-rakosmente.html"
+    },
+    {
+      "id": "foti-fenypark",
+      "cim": "Fóti Fénypark",
+      "tipus": "kiallitas",
+      "hely": "Szeplőtelen Fogantatás-templom kertje, Fót",
+      "terkep": "2151 Fót, Vörösmarty Mihály utca 2.",
+      "megye": true,
+      "kint": true,
+      "rovid": "Fényinstallációk és mesés jelenetek, például Hamupipőke-fényalagút, Hattyúk tava és tengeri világ a fóti templomkertben.",
+      "tol": "2026-11-13",
+      "ig": "2027-01-31",
+      "megj": "Minden nap 17:00–21:00, december 24–25-én zárva.",
+      "ar": "Jegyek 3 100 Ft-tól, 3–14 éveseknek kedvezmény, családi jegy is van, 2 éves korig ingyenes",
+      "link": "https://www.programturizmus.hu/ajanlat-foti-fenypark.html",
+      "kep": "https://cdn.programturizmus.hu/media/image/plakat/ajanlat/202611/40094-foti-fenypark-205204.jpg",
+      "kepForras": "programturizmus.hu"
+    },
+    {
+      "id": "varosligeti-mujeg",
+      "cim": "Városligeti Műjégpálya",
+      "tipus": "sport",
+      "ag": "Korcsolya",
+      "hely": "Városligeti Műjégpálya",
+      "terkep": "1146 Budapest, Olof Palme sétány 5.",
+      "kint": true,
+      "rovid": "Megnyílt a Városligeti Műjégpálya 2026/27-es szezonja; december 6-án Mikulás-korcsolyázás, 18-án csúnyapulcsis korizás.",
+      "leiras": "Normál időszak: hétfő–csütörtök 9–13 és 17–21, péntek 9–13. Kiemelt időszak: péntek 13–21, szombat 10–14 és 16–21, vasárnap 10–14 és 16–20.",
+      "ar": "Normál időszak: felnőtt 3 500 Ft, diák 2 500 Ft; kiemelt időszak: felnőtt 4 500 Ft, diák 3 500 Ft",
+      "tol": "2026-11-20",
+      "ig": "2026-12-31",
+      "megj": "A szezon zárónapját a forrás nem közli.",
+      "link": "https://www.timeout.com/hu/budapest/hirek/penteken-nyit-budapest-egyik-legjobban-vart-jegpalyaja-a-varosligeti-mujegpalya-111926",
+      "kep": "https://media.timeout.com/images/106343558/image.jpg",
+      "kepForras": "Time Out"
+    },
+    {
+      "id": "zenehaza-karacsonyi-ramazuri",
+      "cim": "Karácsonyi Ramazuri",
+      "tipus": "zene",
+      "unnep": "advent",
+      "hely": "Magyar Zene Háza",
+      "terkep": "1146 Budapest, Olof Palme sétány 3.",
+      "rovid": "Karácsonyi családi zenei program a Ramazuri-sorozatban a Magyar Zene Házában.",
+      "idopontok": [
+        "2026-12-12 10:30"
+      ],
+      "link": "https://www.zenehaza.hu/en/occasion/christmas-ramazuri-2"
     }
   ]
 }
