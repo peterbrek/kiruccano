@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-03",
+  "frissitve": "2026-12-10",
   "esemenyek": [
     {
       "id": "gombtanc",
@@ -148,23 +148,6 @@
       "kepForras": "jegy.hu"
     },
     {
-      "id": "kolibri-80nap",
-      "cim": "80 nap alatt a Föld körül",
-      "tipus": "szinhaz",
-      "hely": "Kolibri Színház",
-      "terkep": "1061 Budapest, Jókai tér 10.",
-      "rovid": "Mesejáték Verne regényéből. 120 perc, egy szünettel.",
-      "kor": "9 éves kortól",
-      "ar": "4 300–5 000 Ft",
-      "idopontok": [
-        "2026-12-06 10:00",
-        "2026-12-06 15:00"
-      ],
-      "link": "https://www.jegy.hu/program/80-nap-alatt-a-fold-korul-193734",
-      "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/193/734/80-nap-alatt-a-fold-korul-474-279-289692.webp",
-      "kepForras": "jegy.hu"
-    },
-    {
       "id": "kolibri-micimacko",
       "cim": "Micimackó, avagy mi lesz a Százholdas Pagonnyal?",
       "tipus": "szinhaz",
@@ -261,21 +244,6 @@
       "link": "https://www.jegy.hu/program/zenes-beavato-foglalkozas-6-8-eves-gyerekeknek-liszt-kukacok-akademiaja-192555"
     },
     {
-      "id": "notas-mikulas",
-      "cim": "Nótás Mikulás: Gryllus Vilmos koncertje",
-      "tipus": "zene",
-      "hely": "MOM Kulturális Központ",
-      "terkep": "1124 Budapest, Csörsz utca 18.",
-      "rovid": "Egyórás mikulásnapi gyerekkoncert.",
-      "idopontok": [
-        "2026-12-06 09:30",
-        "2026-12-06 12:00"
-      ],
-      "link": "https://www.jegy.hu/program/notas-mikulas-gryllus-vilmos-koncertje-171235",
-      "kep": "https://pb2.jegy.hu/imgs/system-4/program/000/016/896/gryllus-vilmos-notas-mikulas-original-142445.jpg",
-      "kepForras": "jegy.hu"
-    },
-    {
       "id": "kazuka",
       "cim": "Kazuka Gyerekdalok: Titkos kis sziget",
       "tipus": "zene",
@@ -351,22 +319,6 @@
         "2027-01-01 16:00"
       ],
       "link": "https://mupa.hu/programok/csaladi-es-ifjusagi-programok/aktualis-programok"
-    },
-    {
-      "id": "kolibri-bors",
-      "cim": "Bors néni",
-      "tipus": "szinhaz",
-      "hely": "Kolibri Színház",
-      "terkep": "1061 Budapest, Jókai tér 10.",
-      "rovid": "Meglepetéseket készítenek Bors néninek Lackóval, Titillával, Vízimolnárral és a Játékmesterrel. Kb. 100 perc, szünet nélkül.",
-      "kor": "4–8 év",
-      "idopontok": [
-        "2026-12-05 10:00",
-        "2026-12-05 15:00"
-      ],
-      "link": "https://www.jegy.hu/program/bors-neni-72262",
-      "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/072/262/bors-neni-474-279-286554.webp",
-      "kepForras": "jegy.hu"
     },
     {
       "id": "kolibri-macska",
@@ -477,20 +429,6 @@
       "kep": "https://mupa.hu/storage/media/110344/conversions/muse_2026_04-full-width-hero.webp",
       "kepForras": "Müpa",
       "leiras": "A december 19-i alkalom címe: Adventi hangolódás – zenés-táncos drámafoglalkozás."
-    },
-    {
-      "id": "mikulas-ajandeka",
-      "cim": "A Mikulás ajándéka",
-      "tipus": "unnep",
-      "hely": "Megyeri Klub",
-      "terkep": "1048 Budapest, Megyeri út 207/D.",
-      "rovid": "A Fabula Bábszínház ünnepváró bábjátéka, a végén a Mikulás szaloncukrot oszt.",
-      "kor": "Óvodás és kisiskolás",
-      "ar": "2 820–3 700 Ft",
-      "idopontok": [
-        "2026-12-03 17:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulas-babszinhaz.html"
     },
     {
       "id": "advent-obuda",
@@ -755,21 +693,6 @@
       "kepForras": "jegy.hu"
     },
     {
-      "id": "zenehaza-muzsikalo-karacsony",
-      "cim": "Muzsikáló Természet Zenekar: Karácsony keletről nyugatra",
-      "tipus": "zene",
-      "hely": "Magyar Zene Háza, koncertterem",
-      "terkep": "Magyar Zene Háza, Budapest",
-      "rovid": "Interaktív adventi koncert sok nép karácsonyi dalaival és zenés játékokkal.",
-      "ar": "3 700 Ft",
-      "idopontok": [
-        "2026-12-05 10:30"
-      ],
-      "link": "https://www.zenehaza.hu/en/occasion/musical-nature-orchestra-christmas-from-east-to-west",
-      "kep": "https://zenehaza.hu/storage/37737/Zene-H%C3%A1za-Muzsik%C3%A1l%C3%B3-Term%C3%A9szet-Zenekar-Utaz%C3%A1sok-%C3%A9gen-f%C3%B6ld%C3%B6n-%283%29.jpg",
-      "kepForras": "Magyar Zene Háza"
-    },
-    {
       "id": "advent-szentendre",
       "cim": "Advent Szentendrén",
       "tipus": "unnep",
@@ -784,26 +707,6 @@
       "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/unnepek/advent/adventi-napok/2/664-advent-szentendre.jpg",
       "kepForras": "programturizmus.hu",
       "kint": true
-    },
-    {
-      "id": "lovas-mikulas-erd",
-      "cim": "Lovas Mikulás Simonpusztán",
-      "tipus": "lovas",
-      "ag": "Lovasbemutató",
-      "hely": "Simonpuszta, Érd",
-      "terkep": "2035 Érd, Simonpuszta",
-      "megye": true,
-      "kint": true,
-      "rovid": "Mikulásváró lovas nap pónishow-val, lovasbemutatóval, és a Mikulás lovasszánon érkezik.",
-      "leiras": "11:00–13:30 ingyenes családi kalandok, 11:00–12:30 sétakocsikázás, 13:30 pónishow, 14:30 Shane bűvész, 15:00 Manók a nyeregben lovasbemutató, 15:30 Disney-dalok, 16:15 a Mikulás érkezése lovasszánon.",
-      "ar": "A családi programok ingyenesek, sétalovaglás 1 000 Ft, sétakocsikázás 500 Ft",
-      "idopontok": [
-        "2026-12-05 11:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-lovas-mikulas.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/22373-lovas-mikulas-175812.jfif",
-      "kepForras": "programturizmus.hu",
-      "unnep": "mikulas"
     },
     {
       "id": "csepel-jegpark",
@@ -834,18 +737,6 @@
       "link": "https://www.programturizmus.hu/ajanlat-minipolisz-budapest.html",
       "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/program/gyerekprogramok/kiallitas-gyerekeknek/77/19859-minipolisz-budapest.jpg",
       "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "mng-muzeumi-advent",
-      "cim": "Kaland a Galériában: a Mikulás nyomában",
-      "tipus": "unnep",
-      "hely": "Magyar Nemzeti Galéria",
-      "terkep": "1014 Budapest, Szent György tér 2.",
-      "rovid": "Ünnepváró családi program a Magyar Nemzeti Galériában, a Múzeumi Advent része.",
-      "idopontok": [
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-muzeumi-advent.html"
     },
     {
       "id": "tintanyul-karacsony",
@@ -880,36 +771,6 @@
       "link": "https://operainfo.hu/65_perces_delelotti_eloadaskent_erkezik_a_diotoro_gyerekeknek_2144",
       "kep": "https://www.operainfo.hu/keptar_cikkek/1515.jpg",
       "kepForras": "Operainfo"
-    },
-    {
-      "id": "erzsebetliget-mikulasvaro",
-      "cim": "Mikulásváró",
-      "tipus": "unnep",
-      "hely": "Erzsébetligeti Színház",
-      "terkep": "Erzsébetligeti Színház, Budapest XVI. kerület",
-      "rovid": "Mikulásváró program az Erzsébetligeti Színház színháztermében.",
-      "idopontok": [
-        "2026-12-05"
-      ],
-      "link": "https://kulturliget.hu/esemenyek/mikulasvaro/",
-      "kep": "https://kulturliget.hu/wp-content/uploads/2026/09/1600x1066-mikulasvaro-768x512.png",
-      "kepForras": "Kulturliget"
-    },
-    {
-      "id": "erzsebetliget-kek-madar",
-      "cim": "A kék madár",
-      "tipus": "szinhaz",
-      "hely": "Erzsébetligeti Színház",
-      "terkep": "Erzsébetligeti Színház, Budapest XVI. kerület",
-      "rovid": "Mesemusical Maurice Maeterlinck leghíresebb darabjából, 65 perc szünet nélkül.",
-      "idopontok": [
-        "2026-12-06 11:00"
-      ],
-      "link": "https://kulturliget.hu/esemenyek/a-kek-madar/",
-      "kep": "https://kulturliget.hu/wp-content/uploads/2026/09/1600x1066-kekmadar.jpg",
-      "kepForras": "Kulturliget",
-      "ar": "3 400–4 400 Ft",
-      "kor": "6 éves kortól"
     },
     {
       "id": "visegrad-lovagi-torna",
@@ -1096,105 +957,6 @@
       "kepForras": "programturizmus.hu"
     },
     {
-      "id": "mikulasvonat-gyermekvasut",
-      "cim": "Mikulásvonat a Gyermekvasúton",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "train",
-      "hely": "Gyermekvasút, Hűvösvölgy",
-      "terkep": "Hűvösvölgy állomás, Budapest",
-      "rovid": "A Mikulás a vonaton köszönti a gyerekeket és ajándékot ad nekik.",
-      "leiras": "2025-ben Hűvösvölgyből óránként indultak a vonatok 8:20 és 17:20 között, a jegy csak előre, oda-vissza volt kapható, az állomáson kézműveskedés és arcfestés is volt. A 2026-os részleteket nézd meg a Gyermekvasút oldalán.",
-      "idopontok": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "link": "https://gyermekvasut.hu/en/events",
-      "kep": "https://gyermekvasut.hu/wp-content/uploads/2020/01/mikulas-min.jpg",
-      "kepForras": "Gyermekvasút"
-    },
-    {
-      "id": "csopa-mikulas",
-      "cim": "Mikulás-hétvége a Csodák Palotájában",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "gift",
-      "hely": "Csodák Palotája",
-      "terkep": "1039 Budapest, Mátyás király út 24.",
-      "rovid": "A gyerekek találkoznak a Mikulással és ajándékcsomagot kapnak, mellette tudományos show-k.",
-      "idopontok": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulas-hetvege-program-budapest.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/202611/16208-mikulas-hetvege-program-budapest-174941.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "aeropark-mikulas",
-      "cim": "Mikulás az Aeroparkban",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "plane",
-      "hely": "Aeropark",
-      "terkep": "1185 Budapest, BUD Terminál 2B mellett",
-      "rovid": "A Mikulás egy repülőgép fedélzetén fogadja a családokat és ajándékot ad.",
-      "leiras": "Előre kell idősávot foglalni.",
-      "idopontok": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-aeropark-mikulas.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/202611/31314-aeropark-mikulas-185314.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "mikulashajo",
-      "cim": "Mikuláshajó",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "gift",
-      "hely": "Mahart „Budapest” hajó",
-      "terkep": "Budapest V. kerület, Duna-part",
-      "rovid": "Hajókirándulás a Mikulással és manóival, kézműveskedéssel, manóshow-val és közös énekléssel.",
-      "leiras": "A forrás nem írja meg, honnan indul a hajó, ezt a jegyvásárláskor nézd meg.",
-      "idopontok": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulashajo.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/202611/22309-mikulashajo-100516.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "vasuttortenet-mikulas",
-      "cim": "Mikulás Expressz a Vasúttörténeti Parkban",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "train",
-      "hely": "Magyar Vasúttörténeti Park",
-      "terkep": "1142 Budapest, Tatai út 95.",
-      "rovid": "Mikulás-program a Magyar Vasúttörténeti Parkban.",
-      "idopontok": [
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulas-program-budapest.html"
-    },
-    {
-      "id": "kaszasdulo-mikulas",
-      "cim": "Az igazi Mikulás",
-      "tipus": "szinhaz",
-      "unnep": "mikulas",
-      "ikon": "gift",
-      "hely": "Kaszásdűlői Kulturális Központ (3K)",
-      "terkep": "1033 Budapest, Pethe Ferenc tér 2.",
-      "rovid": "Mikulás-bábelőadás Óbudán.",
-      "idopontok": [
-        "2026-12-05 16:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulas-babszinhaz.html"
-    },
-    {
       "id": "vaci-advent",
       "cim": "Váci Advent",
       "tipus": "unnep",
@@ -1207,25 +969,6 @@
       "tol": "2026-11-27",
       "ig": "2027-01-03",
       "megj": "Gyertyagyújtás advent vasárnapjain 17 órakor, fényfestés hétvégén 17 és 21 óra között.",
-      "link": "https://www.programturizmus.hu/ajanlat-vaci-adventi-vasar-programok.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/plakat/ajanlat/202611/18823-vaci-adventi-vasar-programok-091237.png",
-      "kepForras": "programturizmus.hu",
-      "kint": true
-    },
-    {
-      "id": "vac-mikulas",
-      "cim": "Mikulásfutás és Mikulás-bevonulás Vácon",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "gift",
-      "megye": true,
-      "hely": "Vác, Főtér",
-      "terkep": "2600 Vác, Főtér",
-      "rovid": "Reggel Mikulásfutás, este Mikulás-bevonulás a Főtéren.",
-      "idopontok": [
-        "2026-12-06 09:00",
-        "2026-12-06 17:30"
-      ],
       "link": "https://www.programturizmus.hu/ajanlat-vaci-adventi-vasar-programok.html",
       "kep": "https://cdn.programturizmus.hu/media/image/plakat/ajanlat/202611/18823-vaci-adventi-vasar-programok-091237.png",
       "kepForras": "programturizmus.hu",
@@ -1318,37 +1061,6 @@
       ],
       "link": "https://www.programturizmus.hu/ajanlat-adventi-program-veresegyhazi-medveotthon.html",
       "kint": true
-    },
-    {
-      "id": "veresegyhaz-mikulas",
-      "cim": "Mikulás a kisvonaton, Veresegyház",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "train",
-      "megye": true,
-      "hely": "Veresegyház",
-      "terkep": "Veresegyház",
-      "rovid": "Mikulásos kisvonatozás Veresegyházon.",
-      "idopontok": [
-        "2026-12-05 16:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-veresegyhaz-mikulas.html",
-      "kint": true
-    },
-    {
-      "id": "godollo-mikulas",
-      "cim": "Mikulás Gödöllőn",
-      "tipus": "unnep",
-      "unnep": "mikulas",
-      "ikon": "gift",
-      "megye": true,
-      "hely": "Gödöllő",
-      "terkep": "Gödöllői Királyi Kastély",
-      "rovid": "Mikulás-nap Gödöllőn, kora estétől a kastélypark fényeivel.",
-      "idopontok": [
-        "2026-12-06"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-mikulas-godollo.html"
     },
     {
       "id": "nlsz-mulan",
