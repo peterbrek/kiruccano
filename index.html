@@ -224,7 +224,18 @@ main { display: grid; gap: 26px; padding-top: 16px; }
 .cimke.ing { color: var(--zold); }
 .cimke.zart { color: var(--piros); }
 .cimke.nd { color: var(--j-hobbi-t); }
-.kartya .ikon { margin-top: 8px; }
+.k-gombok { display: grid; gap: 2px; padding-top: 8px; justify-items: center; }
+.ikon.jelol.volt { color: var(--zold); }
+.ikon.jelol.nemkell { color: var(--tinta); }
+.ikon[aria-expanded="true"] { background: var(--lap2); }
+.k-jelol { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 12px 12px; }
+.k-jelol[hidden] { display: none; }
+.jelol-gomb { display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 10px; padding: 9px 10px; font-size: 15px; font-weight: 650; background: var(--lap2); color: var(--tinta); }
+.jelol-gomb svg, .gomb.ikonos svg { width: 18px; height: 18px; flex: none; }
+.jelol-gomb[aria-pressed="true"] { background: var(--tinta); color: var(--bg); }
+.cimke.volt { color: var(--zold); }
+.cimke.nemkell { color: var(--tinta); }
+.kartya.halvany > .k-fo { opacity: .6; }
 .ikon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; color: var(--halk); }
 .ikon svg { width: 22px; height: 22px; }
 .ikon[aria-pressed="true"].sziv { color: var(--piros); }
@@ -286,6 +297,7 @@ main { display: grid; gap: 26px; padding-top: 16px; }
 .szuro .jel { width: 24px; height: 24px; border-radius: 7px; }
 .szuro .jel svg { width: 16px; height: 16px; }
 .szuro.sima { padding-left: 12px; }
+.szuro .db { font-variant-numeric: tabular-nums; opacity: .65; }
 .szuro[aria-pressed="true"] { background: var(--tinta); color: var(--bg); border-color: var(--tinta); }
 .oldalcim { font-size: 26px; font-weight: 700; }
 
@@ -358,6 +370,7 @@ dialog.lap::backdrop { background: rgba(7, 18, 15, .55); }
 .figy { color: var(--piros); font-weight: 600; font-size: 14.5px; margin: 0; }
 .lap-gombok { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .lap-gombok .teljes { grid-column: 1 / -1; }
+.gomb.ikonos { display: flex; align-items: center; justify-content: center; gap: 6px; }
 .lap-gombok .gomb[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -2px; }
 .apro { font-size: 12.5px; color: var(--halk); margin: 0; }
 .megj { font-size: 13.5px; color: var(--halk); margin: 0; }
@@ -384,11 +397,12 @@ dialog.lap::backdrop { background: rgba(7, 18, 15, .55); }
   font-size: 14.5px;
   font-weight: 600;
   z-index: 20;
+  width: max-content;
   max-width: calc(100% - 32px);
 }
 
 @media (prefers-reduced-motion: reduce) { .sav { transition: none; } }
-
+.uzenet .vissza { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 2px; padding: 4px 0 4px 12px; }
 </style>
 </head>
 <body>
@@ -397,7 +411,7 @@ dialog.lap::backdrop { background: rgba(7, 18, 15, .55); }
 <nav class="fulek" aria-label="Fő menü"><div>
   <button class="ful" data-ful="ajanlat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 9.5 7l4 7.5 2.5-4L21 20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Ajánlat</button>
   <button class="ful" data-ful="osszes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Összes</button>
-  <button class="ful" data-ful="sajat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.8-4.7-9.4-9.3C1.5 7.9 3.6 4.8 7 4.8c2 0 3.6 1 5 2.9 1.4-1.9 3-2.9 5-2.9 3.4 0 5.5 3.1 4.4 6.4-1.6 4.6-9.4 9.3-9.4 9.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Kedvencek</button>
+  <button class="ful" data-ful="sajat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.8-4.7-9.4-9.3C1.5 7.9 3.6 4.8 7 4.8c2 0 3.6 1 5 2.9 1.4-1.9 3-2.9 5-2.9 3.4 0 5.5 3.1 4.4 6.4-1.6 4.6-9.4 9.3-9.4 9.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Saját</button>
 </div></nav>
 <dialog id="lap" class="lap" aria-label="Program részletei"></dialog>
 <div id="uzenet" class="uzenet" role="status" aria-live="polite" hidden></div>
@@ -1431,7 +1445,10 @@ function kepDoboz(p) {
 const IKON = {
   sziv: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.8-4.7-9.4-9.3C1.5 7.9 3.6 4.8 7 4.8c2 0 3.6 1 5 2.9 1.4-1.9 3-2.9 5-2.9 3.4 0 5.5 3.1 4.4 6.4-1.6 4.6-9.4 9.3-9.4 9.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   szivTele: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.8-4.7-9.4-9.3C1.5 7.9 3.6 4.8 7 4.8c2 0 3.6 1 5 2.9 1.4-1.9 3-2.9 5-2.9 3.4 0 5.5 3.1 4.4 6.4-1.6 4.6-9.4 9.3-9.4 9.3z" fill="currentColor"/></svg>',
-  x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
+  x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  pipa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  nem: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  pontok: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="18.5" cy="12" r="1.9" fill="currentColor"/></svg>'
 };
 
 function idoIkon(kod) {
@@ -1451,13 +1468,15 @@ function idoIkon(kod) {
 const KULCS = 'kiruccano.v1';
 function olvas(k, ures) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : ures; } catch { return ures; } }
 function ir(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }
-const jelol = Object.assign({ kedvenc: {} }, olvas(KULCS, {}));
+const jelol = Object.assign({ kedvenc: {}, volt: {}, nemkell: {} }, olvas(KULCS, {}));
 delete jelol.voltunk;
 delete jelol.terv;
 const ment = () => ir(KULCS, jelol);
+/* A voltunk és a nem érdekel jelölésű programokat az ajánló nem mutatja, a listák igen. */
+const rejtett = id => !!(jelol.volt[id] || jelol.nemkell[id]);
 
 /* ---------- Állapot ---------- */
-const A = { ful: 'ajanlat', nap: null, napok: [], idoHiba: false, idoTolt: true, eltol: {}, szuro: 'mind', keres: '', esemenyek: [], frissitve: null, nyitott: null };
+const A = { ful: 'ajanlat', nap: null, napok: [], idoHiba: false, idoTolt: true, eltol: {}, szuro: 'mind', keres: '', esemenyek: [], frissitve: null, nyitott: null, sajat: 'kedvenc' };
 
 function vazNapok() {
   const t = [];
@@ -1747,7 +1766,7 @@ function egyedi(sz) {
 /* A következő lovas események akkor is látszanak, ha a kiválasztott napon nincs ilyen. */
 function kovetkezoLovasok(mar) {
   const ma = ymd(new Date());
-  return A.esemenyek.filter(e => e.tipus === 'lovas' && kovetkezo(e, ma) && !mar.has(eid(e)))
+  return A.esemenyek.filter(e => e.tipus === 'lovas' && kovetkezo(e, ma) && !mar.has(eid(e)) && !rejtett(eid(e)))
     .sort((x, y) => kovetkezo(x, ma).localeCompare(kovetkezo(y, ma))).slice(0, 3).map(esemenyElem);
 }
 
@@ -1798,6 +1817,8 @@ function napokRajz() {
 
 function metaSor(p, d) {
   const t = [];
+  if (jelol.volt[p.id]) t.push('<span class="cimke volt">Voltunk</span>');
+  if (jelol.nemkell[p.id]) t.push('<span class="cimke nemkell">Nem érdekel</span>');
   if (p.kat === 'esemeny') {
     t.push(`<span class="cimke">${esc(p.ag || TIPUS[p.tipus] || 'Program')}</span>`);
     if (p.nd) t.push(`<span class="cimke nd">${esc(typeof p.nd === 'string' ? p.nd : 'Érzékenyített')}</span>`);
@@ -1820,24 +1841,33 @@ function metaSor(p, d) {
   return t.join('');
 }
 
-function szivGomb(p) {
-  const kedv = !!jelol.kedvenc[p.id];
-  return `<button class="ikon sziv" data-kedv="${esc(p.id)}" aria-pressed="${kedv}" aria-label="Kedvenc: ${esc(p.nev)}">${kedv ? IKON.szivTele : IKON.sziv}</button>`;
+function kartyaGombok(p) {
+  const kedv = !!jelol.kedvenc[p.id], v = !!jelol.volt[p.id], n = !!jelol.nemkell[p.id];
+  return `<div class="k-gombok">
+      <button class="ikon sziv" data-kedv="${esc(p.id)}" aria-pressed="${kedv}" aria-label="Kedvenc: ${esc(p.nev)}">${kedv ? IKON.szivTele : IKON.sziv}</button>
+      <button class="ikon jelol${v ? ' volt' : ''}${n ? ' nemkell' : ''}" data-menu="1" aria-expanded="false" aria-label="Voltunk vagy nem érdekel: ${esc(p.nev)}">${n ? IKON.nem : v ? IKON.pipa : IKON.pontok}</button>
+    </div>`;
 }
 
+/* A ⋯ gomb a kártya alján nyitja ki a voltunk és a nem érdekel jelölést. */
 function kartya(p, d) {
-  return `<article class="kartya">
+  const v = !!jelol.volt[p.id], n = !!jelol.nemkell[p.id];
+  return `<article class="kartya${n && A.ful === 'osszes' ? ' halvany' : ''}">
     <button class="k-fo" data-nyit="${esc(p.id)}">
       ${kepDoboz(p)}
       <span><span class="k-nev">${esc(p.nev)}</span><span class="k-rov">${esc(p.rovid)}</span><span class="k-meta">${metaSor(p, d)}</span></span>
     </button>
-    ${szivGomb(p)}
+    ${kartyaGombok(p)}
+    <div class="k-jelol" hidden>
+      <button class="jelol-gomb" data-jelol="volt" data-pid="${esc(p.id)}" aria-pressed="${v}">${IKON.pipa}Voltunk</button>
+      <button class="jelol-gomb" data-jelol="nemkell" data-pid="${esc(p.id)}" aria-pressed="${n}">${IKON.nem}Nem érdekel</button>
+    </div>
   </article>`;
 }
 
 const DARAB = 3;
 function otletekRajz(lista, d) {
-  let ok = (lista || []).filter(o => !o.nyit || keresId(o.nyit));
+  let ok = (lista || []).filter(o => !o.nyit || (keresId(o.nyit) && !(d && rejtett(o.nyit))));
   /* Az Ajánlat fülön naponta más három ötlet látszik, a többi az Ünnepi szűrőben. */
   const tobb = d && ok.length > 3;
   if (tobb) ok = ok.map(o => [hash(o.nev + d), o]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(x => x[1]);
@@ -1872,7 +1902,7 @@ function keresId(id) {
     const e = A.esemenyek.find(x => eid(x) === id);
     if (e) return esemenyElem(e);
   }
-  return PROGRAMOK.find(p => p.id === id) || jelol.kedvenc[id] || null;
+  return PROGRAMOK.find(p => p.id === id) || jelol.kedvenc[id] || jelol.volt[id] || jelol.nemkell[id] || null;
 }
 
 function musorRajz() {
@@ -1897,6 +1927,7 @@ function lovasRajz(mar) {
 function ajanlatRajz() {
   const a = aktualisAllapot();
   const sz = szakaszok(a.all, A.nap);
+  sz.forEach(s => { s.lista = s.lista.filter(p => !rejtett(p.id)); });
   const mar = new Set(sz.find(s => s.k === 'lovas').lista.map(p => p.id));
   $('#fo').innerHTML = sz.map(s => szakaszRajz(s, A.nap)).join('') + lovasRajz(mar) + musorRajz();
 }
@@ -1945,13 +1976,28 @@ function osszesRajz() {
   }
 }
 
+const SAJAT = [['kedvenc', 'Kedvencek'], ['volt', 'Voltunk'], ['nemkell', 'Nem érdekel']];
+const SAJAT_URES = {
+  kedvenc: 'Még nincs kedvenc. A szív ikonnal jelölhetsz egy programot, és ezek kerülnek az ajánlatok elejére.',
+  volt: 'Még nincs ilyen jelölés. A kártya ⋯ gombjával vagy a program lapján jelölheted, ahol már jártatok.',
+  nemkell: 'Még nincs ilyen jelölés. A kártya ⋯ gombjával vagy a program lapján jelölheted, ami nem érdekel titeket.'
+};
+
+/* A voltunk és a nem érdekel listában elöl a legutóbb jelöltek. */
+function sajatLista(k) {
+  const ids = Object.keys(jelol[k]);
+  if (k !== 'kedvenc') ids.sort((a, b) => (jelol[k][b].mikor || 0) - (jelol[k][a].mikor || 0));
+  return ids.map(keresId).filter(Boolean);
+}
+
 function sajatRajz() {
-  const lista = Object.keys(jelol.kedvenc).map(keresId).filter(Boolean);
-  const ures = 'Még nincs kedvenc. A szív ikonnal jelölhetsz egy programot, és ezek kerülnek az ajánlatok elejére.';
+  const k = A.sajat, lista = sajatLista(k);
   $('#fo').innerHTML = `
     <section class="szakasz">
-      <h2 class="oldalcim">Kedvencek</h2>
-      <div class="lista">${lista.map(p => kartya(p, null)).join('') || `<p class="ures">${ures}</p>`}</div>
+      <h2 class="oldalcim">Saját</h2>
+      <div class="szurok">${SAJAT.map(([x, t]) => `<button class="szuro sima" data-sajat="${x}" aria-pressed="${k === x}">${esc(t)}<span class="db">${Object.keys(jelol[x]).length}</span></button>`).join('')}</div>
+      ${k !== 'kedvenc' && lista.length ? '<p class="megj">Ezek nem jönnek elő az ajánlóban, de a listákban és a keresésben megmaradnak.</p>' : ''}
+      <div class="lista">${lista.map(p => kartya(p, null)).join('') || `<p class="ures">${SAJAT_URES[k]}</p>`}</div>
     </section>
     <section class="mentes">
       <h3>Mentőkód</h3>
@@ -2001,7 +2047,7 @@ function esemenyDatumok(p) {
 function lapRajz(id) {
   const p = keresId(id);
   if (!p) return;
-  const kedv = !!jelol.kedvenc[id];
+  const kedv = !!jelol.kedvenc[id], v = !!jelol.volt[id], n = !!jelol.nemkell[id];
   const kep = kepAdat(p);
   const q = encodeURIComponent(p.cim && p.kat !== 'esemeny' ? p.cim : (p.terkep || p.nev));
   const zart = A.ful === 'ajanlat' && !nyitva(p, A.nap);
@@ -2018,9 +2064,12 @@ function lapRajz(id) {
     ${p.tip ? `<p class="tipp">${esc(p.tip)}</p>` : ''}
     <div class="lap-gombok">
       <button class="gomb teljes" data-kedv="${esc(id)}" aria-pressed="${kedv}">${kedv ? 'Kedvenc' : 'Kedvencekhez'}</button>
+      <button class="gomb ikonos" data-jelol="volt" data-pid="${esc(id)}" aria-pressed="${v}">${IKON.pipa}Voltunk</button>
+      <button class="gomb ikonos" data-jelol="nemkell" data-pid="${esc(id)}" aria-pressed="${n}">${IKON.nem}Nem érdekel</button>
       ${p.nincsTerkep ? '' : `<a class="gomb" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Térkép</a>`}
       ${p.link ? `<a class="gomb" href="${esc(p.link)}" target="_blank" rel="noopener">${p.kat === 'esemeny' ? 'Jegy, részletek' : 'Honlap'}</a>` : ''}
     </div>
+    ${v || n ? '<p class="megj">Ez a program nem jön elő az ajánlóban, a Saját fülön és a listákban megtalálod.</p>' : ''}
     <p class="apro">Az árak és a nyitvatartás változhatnak, indulás előtt nézd meg a honlapot.</p>
   </div>`;
 }
@@ -2035,19 +2084,57 @@ function lapNyit(id) {
 function lapZar() { A.nyitott = null; const d = $('#lap'); if (d.open) d.close(); }
 
 /* ---------- Műveletek ---------- */
-let uzenetIdo;
-function uzen(t) {
+let uzenetIdo, visszaFn = null;
+function uzen(t, vissza) {
   const u = $('#uzenet');
-  u.textContent = t; u.hidden = false;
+  visszaFn = vissza || null;
+  u.innerHTML = esc(t) + (vissza ? '<button class="vissza" data-vissza="1">Visszavonom</button>' : '');
+  u.hidden = false;
   clearTimeout(uzenetIdo);
-  uzenetIdo = setTimeout(() => { u.hidden = true; }, 2200);
+  uzenetIdo = setTimeout(() => { u.hidden = true; visszaFn = null; }, vissza ? 5000 : 2200);
 }
-const pillanat = p => ({ id: p.id, nev: p.nev, kat: p.kat, tipus: p.tipus, ag: p.ag, nd: p.nd, ikon: p.ikon, kep: p.kep, kepForras: p.kepForras, rovid: p.rovid, ker: p.ker, leiras: p.leiras, link: p.link, hely: p.hely });
+const pillanat = p => ({ id: p.id, nev: p.nev, kat: p.kat, tipus: p.tipus, ag: p.ag, nd: p.nd, ikon: p.ikon, kep: p.kep, kepForras: p.kepForras, rovid: p.rovid, ker: p.ker, leiras: p.leiras, link: p.link, hely: p.hely, mikor: Date.now() });
 
 function kedvencValt(id) {
   if (jelol.kedvenc[id]) { delete jelol.kedvenc[id]; uzen('Kikerült a kedvencek közül'); }
-  else { jelol.kedvenc[id] = pillanat(keresId(id)); uzen('Kedvenc lett'); }
+  else { jelol.kedvenc[id] = pillanat(keresId(id)); delete jelol.nemkell[id]; uzen('Kedvenc lett'); }
   ment();
+}
+
+/* Voltunk vagy nem érdekel: kikerül az ajánlóból, de a listákban és a Saját fülön megmarad. */
+const JELOLESEK = ['kedvenc', 'volt', 'nemkell'];
+function jelolValt(k, id) {
+  const p = keresId(id);
+  if (!p) return;
+  const elotte = {};
+  JELOLESEK.forEach(x => { elotte[x] = jelol[x][id]; });
+  let t;
+  if (jelol[k][id]) {
+    delete jelol[k][id];
+    t = 'Levettem a jelölést';
+  } else {
+    jelol[k][id] = pillanat(p);
+    if (k === 'nemkell') delete jelol.kedvenc[id];
+    t = (k === 'volt' ? 'Voltunk' : 'Nem érdekel') + (A.ful === 'ajanlat' ? ': kikerült az ajánlóból' : ': az ajánló nem mutatja');
+    if (k === 'nemkell' && elotte.kedvenc) t += ' és a kedvencekből';
+  }
+  ment();
+  /* A nyitott lapon maga a gomb a visszavonás, ott az üzenet nem is látszik. */
+  uzen(t, $('#lap').open ? null : () => {
+    JELOLESEK.forEach(x => { if (elotte[x]) jelol[x][id] = elotte[x]; else delete jelol[x][id]; });
+    ment(); rajzol(); uzen('Visszavonva');
+  });
+}
+
+function menuValt(b) {
+  const sor = b.closest('.kartya').querySelector('.k-jelol');
+  const nyit = sor.hidden;
+  document.querySelectorAll('.k-jelol:not([hidden])').forEach(x => {
+    x.hidden = true;
+    x.closest('.kartya').querySelector('[data-menu]').setAttribute('aria-expanded', 'false');
+  });
+  sor.hidden = !nyit;
+  b.setAttribute('aria-expanded', String(nyit));
 }
 const kodol = o => btoa(unescape(encodeURIComponent(JSON.stringify(o))));
 const dekodol = s => JSON.parse(decodeURIComponent(escape(atob(s.trim()))));
@@ -2062,7 +2149,7 @@ async function kodMuvelet(m) {
   }
   try {
     const u = dekodol(t.value);
-    Object.assign(jelol.kedvenc, u.kedvenc || {});
+    JELOLESEK.forEach(x => Object.assign(jelol[x], u[x] || {}));
     ment(); rajzol(); uzen('Mentőkód betöltve');
   } catch { uzen('Ez a kód nem jó, másold ki újra'); }
 }
@@ -2079,6 +2166,10 @@ document.addEventListener('click', e => {
   else if (d.nyit) lapNyit(d.nyit);
   else if (d.bezar) lapZar();
   else if (d.kedv) { kedvencValt(d.kedv); rajzol(); }
+  else if (d.menu) menuValt(b);
+  else if (d.jelol) { jelolValt(d.jelol, d.pid); rajzol(); }
+  else if (d.vissza) { const f = visszaFn; visszaFn = null; $('#uzenet').hidden = true; if (f) f(); }
+  else if (d.sajat) { A.sajat = d.sajat; rajzol(); }
   else if (d.szuro) { A.szuro = d.szuro; rajzol(); }
   else if (d.kod) kodMuvelet(d.kod);
 });
