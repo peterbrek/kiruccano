@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-10",
+  "frissitve": "2026-12-11",
   "esemenyek": [
     {
       "id": "gombtanc",
@@ -466,7 +466,7 @@
       "rovid": "Versenynap ügetőfutamokkal.",
       "idopontok": [
         "2026-12-05",
-        "2026-12-12",
+        "2026-12-12 11:30",
         "2026-12-19"
       ],
       "link": "https://www.programturizmus.hu/ajanlat-kincsem-park-program-jegy.html",
@@ -1198,6 +1198,24 @@
         "2026-12-12 10:30"
       ],
       "link": "https://www.zenehaza.hu/en/occasion/christmas-ramazuri-2"
+    },
+    {
+      "id": "nemzeti-lovarda-edzotovabbkepzes",
+      "cim": "Edzőtovábbképzés és szakmai napok",
+      "tipus": "lovas",
+      "ag": "Lovassport",
+      "hely": "Nemzeti Lovarda",
+      "terkep": "1087 Budapest, Kerepesi út 7.",
+      "rovid": "Kétnapos lovasedzői továbbképzés utánpótlás-válogatott lovasok gyakorlati edzéseivel, amelyek megtekintése minden érdeklődőnek ingyenes.",
+      "leiras": "A Magyar Lovassport Szövetség továbbképzésén a Héraklész és az Utánpótlás-fejlesztési Program lovasai edzenek Iryna Lis vezetésével, délutánonként szakmai előadások is vannak.",
+      "idopontok": [
+        "2026-12-11 08:00",
+        "2026-12-12"
+      ],
+      "ing": true,
+      "link": "https://nemzetilovarda.hu/esemenyek/edzotovabbkepzes-es-szakmai-napok/",
+      "kep": "https://nemzetilovarda.hu/wp-content/uploads/2024/10/tovabbkepzes-illusztracio.jpg",
+      "kepForras": "Nemzeti Lovarda"
     }
   ]
 }
