@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-11",
+  "frissitve": "2026-12-17",
   "esemenyek": [
     {
       "id": "gombtanc",
@@ -57,7 +57,6 @@
       "kor": "5–9 év",
       "ar": "2 500 Ft",
       "idopontok": [
-        "2026-12-05 11:00",
         "2027-01-16"
       ],
       "link": "https://mupa.hu/en/program/family-and-youth-events/playtime-don-t-just-listen-2026-11-21_11-00-stairway-hall",
@@ -75,8 +74,6 @@
       "ar": "Ingyenes",
       "ing": true,
       "idopontok": [
-        "2026-12-06 10:00",
-        "2026-12-13 10:00",
         "2026-12-20 10:00"
       ],
       "link": "https://www.programturizmus.hu/ajanlat-cifra-palota-csaladi-programok-budapest.html",
@@ -108,7 +105,6 @@
       "ar": "Ingyenes",
       "ing": true,
       "idopontok": [
-        "2026-12-06",
         "2027-01-03"
       ],
       "link": "https://www.nhmus.hu/araink/"
@@ -123,8 +119,6 @@
       "kor": "7–10 év",
       "ar": "4 300–5 000 Ft",
       "idopontok": [
-        "2026-12-12 10:00",
-        "2026-12-12 15:00",
         "2026-12-20 15:00"
       ],
       "link": "https://www.jegy.hu/program/magikus-allatok-iskolaja-76062",
@@ -205,8 +199,6 @@
       "rovid": "David Walliams regénye bábokkal: Ben rájön, hogy a nagyijának titkai vannak. 120 perc, egy szünettel.",
       "kor": "10 éves kortól",
       "idopontok": [
-        "2026-12-03 15:00",
-        "2026-12-04 15:00",
         "2026-12-29 18:00"
       ],
       "link": "https://babszinhaz.jegy.hu/program/gengszter-nagyi-72243",
@@ -238,25 +230,9 @@
       "rovid": "Egy-egy hangszerrel ismerkednek a gyerekek. A szülők kb. 90 percig nincsenek bent.",
       "kor": "6–8 év",
       "idopontok": [
-        "2026-12-05 10:00",
         "2026-12-19 10:00"
       ],
       "link": "https://www.jegy.hu/program/zenes-beavato-foglalkozas-6-8-eves-gyerekeknek-liszt-kukacok-akademiaja-192555"
-    },
-    {
-      "id": "kazuka",
-      "cim": "Kazuka Gyerekdalok: Titkos kis sziget",
-      "tipus": "zene",
-      "hely": "Müpa, Üvegterem",
-      "terkep": "1095 Budapest, Komor Marcell utca 1.",
-      "rovid": "Ünnepi gyerekdal-koncert.",
-      "ar": "2 900 Ft",
-      "idopontok": [
-        "2026-12-12 11:00"
-      ],
-      "link": "https://mupa.hu/en/program/family-and-youth-events/kazuka-children-s-songs-secret-little-island-holiday-edition-2026-12-12_11-00-glass-hall",
-      "kep": "https://mupa.hu/storage/media/110273/conversions/32484_minimatine_kazuka_gyerekdalok_titkos_kis_sziget_261212_01-full-width-hero.webp",
-      "kepForras": "Müpa"
     },
     {
       "id": "hokiralyno",
@@ -327,21 +303,6 @@
       "kor": "12–16 év"
     },
     {
-      "id": "kolibri-macska",
-      "cim": "Macska voltam Londonban",
-      "tipus": "szinhaz",
-      "hely": "Kolibri Színház",
-      "terkep": "1061 Budapest, Jókai tér 10.",
-      "rovid": "Péter magányos kisfiú, aki nem tarthat otthon macskát, Jennie pedig kóbor macskalány. 105 perc, egy szünettel.",
-      "kor": "7–10 év",
-      "idopontok": [
-        "2026-12-13 15:00"
-      ],
-      "link": "https://www.jegy.hu/program/macska-voltam-londonban-72265",
-      "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/072/265/macska-voltam-londonban-474-279-296228.webp",
-      "kepForras": "jegy.hu"
-    },
-    {
       "id": "kolibri-vilag",
       "cim": "A világ születése",
       "tipus": "szinhaz",
@@ -366,27 +327,10 @@
       "rovid": "Bábelőadás egy Kalle nevű trollról a fjordok vidékén. 55 perc, szünet nélkül.",
       "kor": "6 éves kortól",
       "idopontok": [
-        "2026-12-11 14:00",
         "2026-12-30 14:00"
       ],
       "link": "https://budapestbabszinhaz.hu/en/shows/72-the-thirsty-troll",
       "kep": "https://budapestbabszinhaz.hu/uploads/shows/810c1ecfb12f9b244dcadce6653c53f1",
-      "kepForras": "Budapest Bábszínház"
-    },
-    {
-      "id": "bab-sarkanyfuto",
-      "cim": "A sárkányfutó átka",
-      "tipus": "szinhaz",
-      "hely": "Budapest Bábszínház",
-      "terkep": "1062 Budapest, Andrássy út 69.",
-      "rovid": "A 12 éves Szofi élete teljesen kaotikus, a szülei elváltak. 140 perc, egy szünettel.",
-      "kor": "10 éves kortól",
-      "idopontok": [
-        "2026-12-10 15:00",
-        "2026-12-12 10:30"
-      ],
-      "link": "https://budapestbabszinhaz.hu/en/shows/85-the-curse-of-the-dragon-bishop",
-      "kep": "https://budapestbabszinhaz.hu/uploads/shows/d838aa4c5eec99e36d71ea22d791e5d2",
       "kepForras": "Budapest Bábszínház"
     },
     {
@@ -472,8 +416,6 @@
       "terkep": "1101 Budapest, Albertirsai út 2-4.",
       "rovid": "Versenynap ügetőfutamokkal.",
       "idopontok": [
-        "2026-12-05",
-        "2026-12-12 11:30",
         "2026-12-19"
       ],
       "link": "https://www.programturizmus.hu/ajanlat-kincsem-park-program-jegy.html",
@@ -589,38 +531,6 @@
       "kepForras": "Budapest Bábszínház"
     },
     {
-      "id": "godollo-kerek-erdo",
-      "cim": "A Négyszögletű Kerek Erdő",
-      "tipus": "szinhaz",
-      "megye": true,
-      "hely": "Gödöllői Királyi Kastély, Barokk színház",
-      "terkep": "2100 Gödöllő, Grassalkovich-kastély",
-      "rovid": "Lázár Ervin meséje mesejátékként, A Scene Műhely előadásában.",
-      "kor": "4 éves kortól",
-      "ar": "3 500–4 200 Ft",
-      "idopontok": [
-        "2026-12-13 15:00"
-      ],
-      "link": "https://kiralyikastely.hu/lazar-ervin-negyszogletu-kerek-erdo-2026-2.html",
-      "kep": "https://kiralyikastely.hu/kep/1200x800/34381.jpg?1793851505",
-      "kepForras": "Gödöllői Királyi Kastély"
-    },
-    {
-      "id": "godollo-advent",
-      "cim": "Advent a Kastélyban",
-      "tipus": "unnep",
-      "megye": true,
-      "hely": "Gödöllői Királyi Kastély",
-      "terkep": "2100 Gödöllő, Grassalkovich-kastély",
-      "rovid": "Adventi hétvége a kastélyban ingyenes bábelőadásokkal és gyerekkoncertekkel.",
-      "leiras": "December 12.: 11 órakor Diótörő mesekoncert, 14 órakor Karácsonyi történet bábelőadás. December 13.: 11 órakor A Mozart család karácsonya gyerekkoncert, 14 órakor Télkirály bábelőadás. Ezek ingyenesek, a Királyi Karácsonyok családi vezetés belépőjegyes.",
-      "idopontok": [
-        "2026-12-12 11:00",
-        "2026-12-13 11:00"
-      ],
-      "link": "https://kiralyikastely.hu/advent-a-kastelyban-2026.html"
-    },
-    {
       "id": "elhivatottak-mng",
       "cim": "Elhivatottak: magyar képzőművésznők a 20. század első felében",
       "tipus": "kiallitas",
@@ -647,24 +557,6 @@
       "kepForras": "programturizmus.hu"
     },
     {
-      "id": "kastelylurkok",
-      "cim": "Kastélylurkók Klubja",
-      "tipus": "hobbi",
-      "ag": "Történelem",
-      "megye": true,
-      "hely": "Gödöllői Királyi Kastély",
-      "terkep": "2100 Gödöllő, Grassalkovich-kastély",
-      "rovid": "Havi szombati klub alsósoknak a kastélyban, előzetes regisztrációval.",
-      "kor": "1–4. osztály",
-      "ar": "5 000 Ft/fő",
-      "idopontok": [
-        "2026-12-13 10:15"
-      ],
-      "link": "https://kiralyikastely.hu/kastelylurkok-klubja1.html",
-      "kep": "https://kiralyikastely.hu/upload/userupload/12/images/Kast%C3%A9lylurk%C3%B3%20koll%C3%A1zs.jpg",
-      "kepForras": "Gödöllői Királyi Kastély"
-    },
-    {
       "id": "ftc-jegkorong",
       "cim": "FTC-Telekom hazai jégkorongmeccsek",
       "tipus": "sport",
@@ -674,7 +566,6 @@
       "rovid": "Az FTC-Telekom hazai ICEHL-mérkőzései a Tüskecsarnokban.",
       "leiras": "Ellenfelek: november 20. HCB Südtirol, november 25. Linz, november 29. Innsbruck, december 6. Milano, december 18. Pustertal, december 20. VSV. Mind ICEHL alapszakasz-mérkőzés.",
       "idopontok": [
-        "2026-12-06 15:30",
         "2026-12-18 18:30",
         "2026-12-20 15:30",
         "2026-12-30 18:30"
@@ -692,8 +583,6 @@
       "leiras": "Körülbelül egyórás koncert, ahol a gyerekek játékosan ismerkednek a zenekarral és a hangszerekkel. A jegy.hu szerint ezek az időpontok most elfogytak. A zenekar autizmusbarát változatot is tart, de az oldal nem jelöli, melyik alkalom ilyen.",
       "ar": "A jegy.hu szerint most minden időpont elfogyott",
       "idopontok": [
-        "2026-12-12 14:30",
-        "2026-12-12 16:30",
         "2027-01-30 14:30",
         "2027-01-30 16:30"
       ],
@@ -748,40 +637,6 @@
       "kepForras": "programturizmus.hu"
     },
     {
-      "id": "tintanyul-karacsony",
-      "cim": "Ünnep, hogyha érzem: Farkasházi Réka és a Tintanyúl",
-      "tipus": "zene",
-      "ag": "Gyerekkoncert",
-      "hely": "MOM Kulturális Központ",
-      "terkep": "1124 Budapest, Csörsz u. 18.",
-      "rovid": "Karácsonyi koncert a 20 éves Farkasházi Réka és a Tintanyúl zenekarral.",
-      "idopontok": [
-        "2026-12-13 11:00",
-        "2026-12-13 14:30"
-      ],
-      "link": "https://programturizmus.jegy.hu/program/unnep-hogyha-erzem-karacsonyi-koncert-farkashazi-reka-es-a-tintanyul-193538/1456639",
-      "ar": "4 580–9 200 Ft",
-      "kep": "https://pb2.jegy.hu/imgs/system-4/program/000/193/538/unnep-hogyha-erzem-karacsonyi-koncert-farkashazi-reka-es-a-tintanyul-original-288031.jpg",
-      "kepForras": "jegy.hu"
-    },
-    {
-      "id": "diotoro-nektar",
-      "cim": "Diótörő balett-mese",
-      "tipus": "zene",
-      "ag": "Balett",
-      "hely": "Óbudai Kulturális Központ",
-      "terkep": "Óbudai Kulturális Központ, Budapest",
-      "rovid": "A Nektár Színház 65 perces délelőtti Diótörő-előadása óvodásoknak és kisiskolásoknak.",
-      "kor": "Óvodásoknak és kisiskolásoknak",
-      "idopontok": [
-        "2026-12-13"
-      ],
-      "megj": "Délelőtti előadás.",
-      "link": "https://operainfo.hu/65_perces_delelotti_eloadaskent_erkezik_a_diotoro_gyerekeknek_2144",
-      "kep": "https://www.operainfo.hu/keptar_cikkek/1515.jpg",
-      "kepForras": "Operainfo"
-    },
-    {
       "id": "visegrad-lovagi-torna",
       "cim": "Lovagi torna Visegrádon",
       "tipus": "lovas",
@@ -794,8 +649,6 @@
       "leiras": "12:00 találkozó a Salamon-torony bejáratánál és toronylátogatás, 12:30 lovagi torna a szabadtéri színpadon, 13:30 királyi lakoma. Foglalni a Renaissance Étteremben lehet.",
       "ar": "Felnőtt 14 500 Ft, gyermek (3–14 év) 7 250 Ft",
       "idopontok": [
-        "2026-12-05 12:00",
-        "2026-12-12 12:00",
         "2026-12-19 12:00"
       ],
       "link": "https://www.programturizmus.hu/ajanlat-lovagi-torna.html",
@@ -822,21 +675,6 @@
       "link": "https://budappest.com/budapest-events/kockaland-lego-experience-in-budapest-interactive-playhouse-and-exhibition/",
       "kep": "https://budappest.com/wp-content/uploads/2026/06/kockaland-budapest.png",
       "kepForras": "BudAppest"
-    },
-    {
-      "id": "kockabaratok-lego-borze",
-      "cim": "Kockabarátok LEGO- és játékbörze",
-      "tipus": "hobbi",
-      "ag": "LEGO",
-      "hely": "Klauzál téri Vásárcsarnok",
-      "terkep": "1072 Budapest, Klauzál tér 11.",
-      "rovid": "LEGO- és játékbörze a Klauzál téri Vásárcsarnokban.",
-      "idopontok": [
-        "2026-12-12"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-lego-vasar.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/36242-lego-vasar-083356.png",
-      "kepForras": "programturizmus.hu"
     },
     {
       "id": "zenehaza-kakics-betlehem",
@@ -867,22 +705,6 @@
       "link": "https://budapestbabszinhaz.hu/en/shows/113-pettson-es-findusz",
       "kep": "https://budapestbabszinhaz.hu/uploads/shows/e5b716880af5a712487241cd2743097d",
       "kepForras": "Budapest Bábszínház"
-    },
-    {
-      "id": "ocsa-kocka-tarsasjatek",
-      "cim": "Kocka és Társasjáték Klub",
-      "tipus": "hobbi",
-      "ag": "Társasjáték",
-      "hely": "Ócsa",
-      "terkep": "Ócsa",
-      "megye": true,
-      "rovid": "Kocka- és társasjátékklub Ócsán.",
-      "idopontok": [
-        "2026-12-12"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-kocka-es-tarsasjatek-klub-ocsa.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/202609/40006-kocka-es-tarsasjatek-klub-ocsa-090220.jpg",
-      "kepForras": "programturizmus.hu"
     },
     {
       "id": "advent-bazilika",
@@ -986,22 +808,6 @@
       "kint": true
     },
     {
-      "id": "vac-luca",
-      "cim": "Luca-szék-faragás Vácon",
-      "tipus": "hobbi",
-      "ag": "Kézművesség",
-      "unnep": "advent",
-      "ikon": "candle",
-      "megye": true,
-      "hely": "Elefántos ház, Vác",
-      "terkep": "Elefántos ház, Vác",
-      "rovid": "Luca-napi kézműves délután a Váci Advent programjában.",
-      "idopontok": [
-        "2026-12-12 14:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-vaci-adventi-vasar-programok.html"
-    },
-    {
       "id": "budaors-advent",
       "cim": "Budaörsi Advent",
       "tipus": "unnep",
@@ -1019,78 +825,6 @@
       "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/13342-budaorsi-advent-155100.jpg",
       "kepForras": "programturizmus.hu",
       "kint": true
-    },
-    {
-      "id": "budaors-csaladi",
-      "cim": "Családi napok a Budaörsi Adventen",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "ikon": "gift",
-      "megye": true,
-      "hely": "Budaörs",
-      "terkep": "Budaörs",
-      "rovid": "December 6-án mesekoncert, bábelőadás, mézeskalácssütés, állatsimogató és pónilovaglás, 13-án egész napos Budaörs Karácsonya.",
-      "idopontok": [
-        "2026-12-06",
-        "2026-12-13 11:00"
-      ],
-      "ing": true,
-      "link": "https://www.programturizmus.hu/ajanlat-budaorsi-advent.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/13342-budaorsi-advent-155100.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "biatorbagy-angyalfia",
-      "cim": "Angyalfia vásár Biatorbágyon",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "ikon": "christmas-tree",
-      "megye": true,
-      "hely": "Biatorbágy, Faluház és Baross utca",
-      "terkep": "Biatorbágy, Baross Gábor utca",
-      "rovid": "Adventi vásár körhintával és workshopokkal, vasárnap 16:30-kor gyertyagyújtással.",
-      "idopontok": [
-        "2026-12-12 10:00",
-        "2026-12-13 10:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-advent-biatorbagy.html",
-      "kint": true
-    },
-    {
-      "id": "medveotthon-advent",
-      "cim": "Adventi vasárnapok a Medveotthonban",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "ikon": "paw",
-      "megye": true,
-      "hely": "Veresegyházi Medveotthon",
-      "terkep": "Veresegyházi Medveotthon",
-      "rovid": "Adventi programok a Veresegyházi Medveotthonban.",
-      "idopontok": [
-        "2026-12-06",
-        "2026-12-13"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-adventi-program-veresegyhazi-medveotthon.html",
-      "kint": true
-    },
-    {
-      "id": "nlsz-mulan",
-      "cim": "Mulan – Nemzeti Lovas Színház",
-      "tipus": "lovas",
-      "ag": "Lovas színház",
-      "hely": "Kincsem Park, Nemzeti Lovas Színház",
-      "terkep": "1101 Budapest, Albertirsai út 2-4.",
-      "rovid": "A Mulan-mese alapján készült családi lovas musical lovas jelenetekkel és lovas koreográfiákkal.",
-      "kor": "Családi előadás",
-      "idopontok": [
-        "2026-12-05 17:00",
-        "2026-12-06 11:00",
-        "2026-12-12 17:00",
-        "2026-12-13 15:00"
-      ],
-      "link": "https://nemzetilovasszinhaz.hu/mulan/",
-      "kep": "https://nemzetilovasszinhaz.hu/wp-content/uploads/2026/08/Mulan-galeria-2.webp",
-      "kepForras": "Nemzeti Lovas Színház"
     },
     {
       "id": "nlsz-diotoro",
@@ -1122,11 +856,6 @@
       "rovid": "Hétvégenként adventi vásár, jégpálya, gyertyagyújtások és gyerekprogramok a dunakeszi Katonadombon.",
       "leiras": "A programban Mikulás-előadás és gyerekkoncert is szerepel. December 5-én 16:00–19:00 között, december 11-én 16:00-tól vannak programok.",
       "idopontok": [
-        "2026-12-05 16:00",
-        "2026-12-06",
-        "2026-12-11 16:00",
-        "2026-12-12",
-        "2026-12-13",
         "2026-12-19",
         "2026-12-20"
       ],
@@ -1196,37 +925,6 @@
       "link": "https://www.timeout.com/hu/budapest/hirek/penteken-nyit-budapest-egyik-legjobban-vart-jegpalyaja-a-varosligeti-mujegpalya-111926",
       "kep": "https://media.timeout.com/images/106343558/image.jpg",
       "kepForras": "Time Out"
-    },
-    {
-      "id": "zenehaza-karacsonyi-ramazuri",
-      "cim": "Karácsonyi Ramazuri",
-      "tipus": "zene",
-      "unnep": "advent",
-      "hely": "Magyar Zene Háza",
-      "terkep": "1146 Budapest, Olof Palme sétány 3.",
-      "rovid": "Karácsonyi családi zenei program a Ramazuri-sorozatban a Magyar Zene Házában.",
-      "idopontok": [
-        "2026-12-12 10:30"
-      ],
-      "link": "https://www.zenehaza.hu/en/occasion/christmas-ramazuri-2"
-    },
-    {
-      "id": "nemzeti-lovarda-edzotovabbkepzes",
-      "cim": "Edzőtovábbképzés és szakmai napok",
-      "tipus": "lovas",
-      "ag": "Lovassport",
-      "hely": "Nemzeti Lovarda",
-      "terkep": "1087 Budapest, Kerepesi út 7.",
-      "rovid": "Kétnapos lovasedzői továbbképzés utánpótlás-válogatott lovasok gyakorlati edzéseivel, amelyek megtekintése minden érdeklődőnek ingyenes.",
-      "leiras": "A Magyar Lovassport Szövetség továbbképzésén a Héraklész és az Utánpótlás-fejlesztési Program lovasai edzenek Iryna Lis vezetésével, délutánonként szakmai előadások is vannak.",
-      "idopontok": [
-        "2026-12-11 08:00",
-        "2026-12-12"
-      ],
-      "ing": true,
-      "link": "https://nemzetilovarda.hu/esemenyek/edzotovabbkepzes-es-szakmai-napok/",
-      "kep": "https://nemzetilovarda.hu/wp-content/uploads/2024/10/tovabbkepzes-illusztracio.jpg",
-      "kepForras": "Nemzeti Lovarda"
     },
     {
       "id": "kolibri-bors",
@@ -1305,8 +1003,6 @@
       "rovid": "Csillagászati matiné gyerekeknek: december 12-én a meteoritokról, 19-én Bolygószimatolás.",
       "leiras": "A szervezők az időpont és a program változtatásának jogát fenntartják.",
       "idopontok": [
-        "2026-12-12 10:00",
-        "2026-12-12 13:00",
         "2026-12-19 10:00",
         "2026-12-19 13:00"
       ],
@@ -1324,10 +1020,6 @@
       "rovid": "Esti nyilvános bemutatók 18 órától a Szaturnuszról, a Hold krátereiről és a Geminidák meteorrajról.",
       "leiras": "Egyes estéken holdfotózás is van. A szervezők az időpont és a program változtatásának jogát fenntartják.",
       "idopontok": [
-        "2026-12-11 18:00",
-        "2026-12-12 18:00",
-        "2026-12-13 18:00",
-        "2026-12-14 18:00",
         "2026-12-17 18:00",
         "2026-12-18 18:00",
         "2026-12-19 18:00",
@@ -1348,26 +1040,11 @@
       "leiras": "A pontos időpontokat a Zeneakadémia honlapja mutatja.",
       "ar": "1 720–7 770 Ft, diákoknak 50% kedvezmény",
       "idopontok": [
-        "2026-12-12",
         "2026-12-23",
         "2026-12-28",
         "2026-12-31"
       ],
       "link": "https://www.programturizmus.hu/ajanlat-zeneakademia-epuletlatogatas.html"
-    },
-    {
-      "id": "fono-gyerektanchaz",
-      "cim": "Gyerektáncház a Fonóban",
-      "tipus": "zene",
-      "ag": "Táncház",
-      "hely": "Fonó Budai Zeneház",
-      "terkep": "1116 Budapest, Sztregova utca 3.",
-      "rovid": "A Fitos Dezső Társulat gyerektáncháza, ahová kicsiket, nagyokat, szülőket és nagyszülőket is várnak.",
-      "ar": "1 500 Ft/fő",
-      "idopontok": [
-        "2026-12-12 17:00"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-gyermektanchaz-budapest.html"
     },
     {
       "id": "neprajzi-mezeskalacs",
@@ -1386,54 +1063,6 @@
       "link": "https://www.jegy.hu/program/meta-matine-155303",
       "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/155/303/meta-matine-474-279-299326.webp",
       "kepForras": "jegy.hu"
-    },
-    {
-      "id": "visegrad-advent-gyertya",
-      "cim": "Advent Visegrádon – harmadik gyertyagyújtás",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "hely": "I. Károly tér, Visegrád",
-      "terkep": "Visegrád, I. Károly tér",
-      "megye": true,
-      "kint": true,
-      "rovid": "Harmadik adventi gyertyagyújtás a visegrádi rendezvénytéren a Visegrádi Fellegvár Óvoda közreműködésével.",
-      "idopontok": [
-        "2026-12-12 16:00"
-      ],
-      "link": "https://visitvisegrad.hu/program/advent-visegradon-2-2/",
-      "ing": true,
-      "kep": "https://visitvisegrad.hu/wp-content/uploads/2026/09/Adventi-gyertyagyujtas-12.jpg",
-      "kepForras": "visitvisegrad.hu"
-    },
-    {
-      "id": "dunaharaszti-luca",
-      "cim": "Luca-napi játszóház",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "hely": "József Attila Művelődési Ház, Dunaharaszti",
-      "terkep": "2330 Dunaharaszti, Táncsics Mihály utca 2.",
-      "megye": true,
-      "rovid": "Luca-napi játszóház a dunaharaszti művelődési házban.",
-      "idopontok": [
-        "2026-12-13"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-luca-napi-program.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/202611/17341-luca-napi-program-205633.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "biatorbagy-luca-viadukt",
-      "cim": "Luca-nap a Viaduktnál",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "hely": "Biatorbágyi viadukt",
-      "terkep": "2051 Biatorbágy, viadukt",
-      "megye": true,
-      "rovid": "Luca-napi program a biatorbágyi viaduktnál.",
-      "idopontok": [
-        "2026-12-11"
-      ],
-      "link": "https://www.programturizmus.hu/ajanlat-luca-napi-program.html"
     }
   ]
 }
