@@ -1704,12 +1704,11 @@ function kozelgoUnnepek() {
 
 /* Minden aznapi esemény pontosan egy szakaszba kerül. */
 function esemenyekSzetosztva(d, fedett) {
-  const o = { nd: [], lovas: [], unnep: {}, megye: [], kiall: [], zene: [], hobbi: [], esem: [] };
+  const o = { nd: [], unnep: {}, megye: [], kiall: [], zene: [], hobbi: [], esem: [] };
   const us = unnepiIdoszakok(d);
   for (const e of aznapiak(d, fedett)) {
     const u = unnepetKeres(e, us);
     if (e.nd) o.nd.push(e);
-    else if (e.tipus === 'lovas') o.lovas.push(e);
     else if (u) (o.unnep[u.id] = o.unnep[u.id] || []).push(e);
     else if (e.megye && szabadNap(d)) o.megye.push(e);
     else if (e.tipus === 'kiallitas') o.kiall.push(e);
@@ -1725,7 +1724,6 @@ function szakaszok(all, d) {
   const ev = esemenyekSzetosztva(d, rossz);
   const szabad = rossz ? ['bent'] : ['bent', 'kint', 'vegyes'];
   const nd = { k: 'nd', cim: 'Neurodivergens gyerekeknek', lista: ev.nd };
-  const lovas = { k: 'lovas', cim: 'Lovas program', lista: ev.lovas };
   const unnepek = unnepiIdoszakok(d).map(u => ({
     k: 'u-' + u.id, cim: u.cim, alcim: unnepCimke(u, d), otletek: u.otletek,
     lista: [...(ev.unnep[u.id] || []), ...PROGRAMOK.filter(p => (p.unnep || []).includes(u.id) && !p.csakLista && (!p.megye || szabadNap(d)) && szabad.includes(p.hely) && nyitva(p, d))]
@@ -1737,20 +1735,20 @@ function szakaszok(all, d) {
   const megye = { k: 'megye', cim: 'Kiruccanás Pest megyébe', darab: 2, lista: szabadNap(d) ? [...ev.megye, ...PROGRAMOK.filter(p => p.megye && !p.csakLista && szabad.includes(p.hely) && nyitva(p, d))] : [] };
   const kintiek = () => helyek(['tura', 'park', 'jatszoter'], ['kint', 'vegyes'], d);
   const fedett = () => helyek(['jatek', 'muzeum'], ['bent'], d);
-  if (all === 'jo') return egyedi([nd, lovas, ...unnepek,
+  if (all === 'jo') return egyedi([nd, ...unnepek,
     { k: 'tura', cim: 'Könnyű kirándulás', lista: helyek(['tura'], ['kint'], d) },
     { k: 'kint', cim: 'Park, játszótér', lista: helyek(['park', 'jatszoter'], ['kint', 'vegyes'], d) },
     zene, bol, kiall, hobbi, megye]);
-  if (all === 'valtozo') return egyedi([nd, lovas, ...unnepek,
+  if (all === 'valtozo') return egyedi([nd, ...unnepek,
     { k: 'kint', cim: 'Kint, ha kitart az idő', lista: kintiek() },
     { k: 'bent', cim: 'B-terv fedett helyen', lista: fedett() },
     zene, bol, kiall, hobbi, megye]);
-  if (rossz) return egyedi([nd, lovas, ...unnepek,
+  if (rossz) return egyedi([nd, ...unnepek,
     { k: 'jatek', cim: 'Trambulin, játszóház', lista: helyek(['jatek'], ['bent'], d) },
     zene, kiall, bol, hobbi,
     { k: 'muzeum', cim: 'Múzeum, kiállítás, barlang', lista: helyek(['muzeum'], ['bent'], d) },
     megye]);
-  return egyedi([nd, lovas, ...unnepek,
+  return egyedi([nd, ...unnepek,
     { k: 'kint', cim: 'Ha jó idő lesz', lista: kintiek() },
     { k: 'bent', cim: 'Ha rossz idő lesz', lista: fedett() },
     zene, bol, kiall, hobbi, megye]);
@@ -1761,13 +1759,6 @@ function egyedi(sz) {
   const volt = new Set();
   for (const s of sz) s.lista = s.lista.filter(p => !volt.has(p.id) && volt.add(p.id));
   return sz;
-}
-
-/* A következő lovas események akkor is látszanak, ha a kiválasztott napon nincs ilyen. */
-function kovetkezoLovasok(mar) {
-  const ma = ymd(new Date());
-  return A.esemenyek.filter(e => e.tipus === 'lovas' && kovetkezo(e, ma) && !mar.has(eid(e)) && !rejtett(eid(e)))
-    .sort((x, y) => kovetkezo(x, ma).localeCompare(kovetkezo(y, ma))).slice(0, 3).map(esemenyElem);
 }
 
 /* ---------- Rajzolás ---------- */
@@ -1915,21 +1906,11 @@ function musorRajz() {
   </section>`;
 }
 
-function lovasRajz(mar) {
-  const lista = kovetkezoLovasok(mar);
-  if (!lista.length) return '';
-  return `<section class="szakasz">
-    <div class="szakasz-fej"><h2>Legközelebbi lovas események</h2><button class="masik" data-ugrik="lovas">Mind</button></div>
-    <div class="lista">${lista.map(p => kartya(p, null)).join('')}</div>
-  </section>`;
-}
-
 function ajanlatRajz() {
   const a = aktualisAllapot();
   const sz = szakaszok(a.all, A.nap);
   sz.forEach(s => { s.lista = s.lista.filter(p => !rejtett(p.id)); });
-  const mar = new Set(sz.find(s => s.k === 'lovas').lista.map(p => p.id));
-  $('#fo').innerHTML = sz.map(s => szakaszRajz(s, A.nap)).join('') + lovasRajz(mar) + musorRajz();
+  $('#fo').innerHTML = sz.map(s => szakaszRajz(s, A.nap)).join('') + musorRajz();
 }
 
 const SZUROK = [['mind', 'Mind'], ['esemeny', 'Aktuális'], ['unnep', 'Ünnepi'], ['zene', 'Zene'], ['kiallitas', 'Kiállítás'], ['lovas', 'Lovas'], ['hobbi', 'Hobbi, sport'], ['nd', 'Neurodivergens'], ['megye', 'Pest megye'], ['tura', 'Túra'], ['park', 'Park'], ['jatszoter', 'Játszótér'], ['jatek', 'Trambulin, játszóház'], ['muzeum', 'Múzeum']];
