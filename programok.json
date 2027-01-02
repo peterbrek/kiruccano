@@ -42,7 +42,7 @@
       "kor": "5–9 év",
       "ar": "2 500 Ft",
       "idopontok": [
-        "2027-01-16"
+        "2027-01-16 11:00"
       ],
       "link": "https://mupa.hu/en/program/family-and-youth-events/playtime-don-t-just-listen-2026-11-21_11-00-stairway-hall",
       "kep": "https://mupa.hu/storage/media/110209/conversions/zenebona_2026_02-full-width-hero.webp",
@@ -102,8 +102,8 @@
       "rovid": "Fény, hang, mozgás és vetítés idézi meg a kezdetek kezdetét. 60 perc.",
       "kor": "9 éves kortól",
       "idopontok": [
-        "2026-12-28 15:00",
-        "2027-01-07 15:00"
+        "2027-01-07 15:00",
+        "2027-01-23 15:00"
       ],
       "link": "https://www.jegy.hu/program/a-vilag-szuletese-193733",
       "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/193/733/a-vilag-szuletese-474-279-288497.webp",
@@ -286,7 +286,8 @@
       "rovid": "Meglepetéseket készítenek Bors néninek Lackóval, Titillával, Vízimolnárral és a Játékmesterrel. Kb. 100 perc, szünet nélkül.",
       "kor": "4–8 év",
       "idopontok": [
-        "2027-01-03 10:00"
+        "2027-01-03 10:00",
+        "2027-01-30 10:00"
       ],
       "link": "https://www.jegy.hu/program/bors-neni-72262",
       "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/072/262/bors-neni-474-279-286554.webp",
@@ -321,7 +322,8 @@
         "2027-01-23 10:30"
       ],
       "hely": "Müpa",
-      "terkep": "1095 Budapest, Komor Marcell utca 1."
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "ar": "2 900 Ft"
     },
     {
       "id": "varkert-pluss-farsang",
@@ -362,7 +364,9 @@
         "2027-01-10 12:00"
       ],
       "hely": "Müpa",
-      "terkep": "1095 Budapest, Komor Marcell utca 1."
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "ar": "Ingyenes",
+      "ing": true
     },
     {
       "id": "aprok-tanca",
@@ -442,6 +446,282 @@
       "ig": "2027-12-31",
       "megj": "Egész évben.",
       "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/program/gyerekprogramok/kiallitas-gyerekeknek/77/19859-minipolisz-budapest.jpg"
+    },
+    {
+      "id": "kolibri-kisertetfolyoso",
+      "cim": "Mágikus állatok iskolája – A kísértetfolyosó",
+      "tipus": "szinhaz",
+      "hely": "Kolibri Színház",
+      "terkep": "1061 Budapest, Jókai tér 10.",
+      "rovid": "Gyerekelőadás a Kolibri Színházban.",
+      "link": "https://www.jegy.hu/program/magikus-allatok-iskolaja-a-kisertetfolyoso-165667",
+      "idopontok": [
+        "2027-01-09 15:00"
+      ]
+    },
+    {
+      "id": "kolibri-80nap",
+      "cim": "80 nap alatt a Föld körül",
+      "tipus": "szinhaz",
+      "hely": "Kolibri Színház",
+      "terkep": "1061 Budapest, Jókai tér 10.",
+      "rovid": "Gyerekelőadás a Kolibri Színházban.",
+      "link": "https://www.jegy.hu/program/80-nap-alatt-a-fold-korul-193734",
+      "idopontok": [
+        "2027-01-10 10:00",
+        "2027-01-10 15:00",
+        "2027-01-11 15:00"
+      ]
+    },
+    {
+      "id": "kolibri-micimacko",
+      "cim": "Micimackó, avagy mi lesz a Százholdas Pagonnyal?",
+      "tipus": "szinhaz",
+      "hely": "Kolibri Színház",
+      "terkep": "1061 Budapest, Jókai tér 10.",
+      "rovid": "Micimackó-előadás a Kolibri Színházban.",
+      "link": "https://www.jegy.hu/program/micimacko-avagy-mi-lesz-a-szazholdas-pagonnyal-181855",
+      "idopontok": [
+        "2027-01-16 15:00"
+      ]
+    },
+    {
+      "id": "kolibri-magikus",
+      "cim": "Mágikus állatok iskolája",
+      "tipus": "szinhaz",
+      "hely": "Kolibri Színház",
+      "terkep": "1061 Budapest, Jókai tér 10.",
+      "rovid": "Gyerekelőadás a Kolibri Színházban.",
+      "link": "https://www.jegy.hu/program/magikus-allatok-iskolaja-76062",
+      "idopontok": [
+        "2027-01-17 10:00",
+        "2027-01-17 15:00",
+        "2027-01-19 15:00"
+      ]
+    },
+    {
+      "id": "kolibri-macska",
+      "cim": "Macska voltam Londonban",
+      "tipus": "szinhaz",
+      "hely": "Kolibri Színház",
+      "terkep": "1061 Budapest, Jókai tér 10.",
+      "rovid": "Gyerekelőadás a Kolibri Színházban.",
+      "link": "https://www.jegy.hu/program/macska-voltam-londonban-72265",
+      "idopontok": [
+        "2027-01-24 15:00"
+      ]
+    },
+    {
+      "id": "babszinhaz-berzsian",
+      "cim": "Berzsián és Dideki",
+      "tipus": "szinhaz",
+      "hely": "Budapest Bábszínház",
+      "terkep": "Budapest Bábszínház, Budapest",
+      "rovid": "Bábelőadás Lázár Ervin meséjéből.",
+      "link": "https://budapestbabszinhaz.hu/en/shows/87-berzsian-and-dideki",
+      "kor": "6 éves kortól",
+      "idopontok": [
+        "2027-01-29 18:00"
+      ]
+    },
+    {
+      "id": "babszinhaz-sarkanypuspok",
+      "cim": "The Curse of the Dragon Bishop",
+      "tipus": "szinhaz",
+      "hely": "Budapest Bábszínház",
+      "terkep": "Budapest Bábszínház, Budapest",
+      "rovid": "A Bábszínház nagyszínpadi előadása nagyobb gyerekeknek.",
+      "link": "https://budapestbabszinhaz.hu/en/shows/85-the-curse-of-the-dragon-bishop",
+      "kor": "10 éves kortól",
+      "idopontok": [
+        "2027-01-29 18:00"
+      ]
+    },
+    {
+      "id": "mupa-mus-e",
+      "cim": "MUS-E – Zenén innen, zenén túl",
+      "tipus": "zene",
+      "hely": "Müpa, Lépcsőterem",
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "rovid": "Interaktív művészeti foglalkozás gyerekeknek.",
+      "link": "https://mupa.hu/program/csaladi-es-ifjusagi-programok/mus-e-zenen-innen-zenen-tul-2027-01-09_11-00-lepcsoterem",
+      "ar": "2 500 Ft",
+      "idopontok": [
+        "2027-01-09 11:00",
+        "2027-01-23 11:00"
+      ]
+    },
+    {
+      "id": "cifra-palota",
+      "cim": "Cifra Palota családi délelőtt",
+      "tipus": "zene",
+      "hely": "Müpa",
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "rovid": "Interaktív családi programok vasárnap délelőtt.",
+      "link": "https://mupa.hu/program/csaladi-es-ifjusagi-programok/cifra-palota-2027-01-10_10-00-kek-terem",
+      "ar": "Ingyenes",
+      "ing": true,
+      "idopontok": [
+        "2027-01-10 10:00",
+        "2027-01-17 10:00",
+        "2027-01-24 10:00"
+      ]
+    },
+    {
+      "id": "mupa-nepi-klasszikus",
+      "cim": "Népi vagy klasszikus",
+      "tipus": "zene",
+      "hely": "Müpa, Üvegterem",
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "rovid": "Családi zenés program a népzene és a klasszikus zene világából.",
+      "link": "https://mupa.hu/program/csaladi-es-ifjusagi-programok/nepi-vagy-klasszikus-2027-01-16_10-30-uvegterem",
+      "ar": "2 500 Ft",
+      "idopontok": [
+        "2027-01-16 10:30"
+      ]
+    },
+    {
+      "id": "mupa-hary-janos",
+      "cim": "Háry János: igaz/hamis – matinékoncert",
+      "tipus": "zene",
+      "hely": "Müpa, Bartók Béla Nemzeti Hangversenyterem",
+      "terkep": "1095 Budapest, Komor Marcell utca 1.",
+      "rovid": "Délelőtti matinékoncert Háry János történetére.",
+      "link": "https://mupa.hu/program/csaladi-es-ifjusagi-programok/hary-janos-igaz-hamis-matinekoncert-2027-01-30_10-00-bbnh",
+      "ar": "2 000–4 500 Ft",
+      "idopontok": [
+        "2027-01-30 10:00"
+      ]
+    },
+    {
+      "id": "zenehaza-termeszetzenekar",
+      "cim": "Musical Nature Orchestra: New Year, Bringer of Joy",
+      "tipus": "zene",
+      "hely": "Magyar Zene Háza",
+      "terkep": "Magyar Zene Háza, Városliget, Budapest",
+      "rovid": "Újévi témájú családi zenei program.",
+      "link": "https://zenehaza.hu/en/occasion/musical-nature-orchestra-new-year-bringer-of-joy",
+      "idopontok": [
+        "2027-01-09 10:30"
+      ]
+    },
+    {
+      "id": "zenehaza-lets-play",
+      "cim": "Let's Play Music!",
+      "tipus": "zene",
+      "hely": "Magyar Zene Háza",
+      "terkep": "Magyar Zene Háza, Városliget, Budapest",
+      "rovid": "Interaktív zenei foglalkozás családoknak.",
+      "link": "https://zenehaza.hu/en/occasion/lets-play-music-16",
+      "idopontok": [
+        "2027-01-15 17:00"
+      ]
+    },
+    {
+      "id": "zenehaza-kokopelli",
+      "cim": "Kokopelli jazzmatiné",
+      "tipus": "zene",
+      "hely": "Magyar Zene Háza",
+      "terkep": "Magyar Zene Háza, Városliget, Budapest",
+      "rovid": "Interaktív családi jazzmatiné.",
+      "link": "https://zenehaza.hu/en/occasion/kokopelli-jazz-matinee-2",
+      "idopontok": [
+        "2027-01-23 10:30"
+      ]
+    },
+    {
+      "id": "kulturliget-hokiralyno",
+      "cim": "Hókirálynő",
+      "tipus": "szinhaz",
+      "hely": "Erzsébetligeti Színház",
+      "terkep": "1165 Budapest, Hunyadvár utca 43/C",
+      "rovid": "Családi előadás az Erzsébetligeti Színházban.",
+      "link": "https://kulturliget.hu/esemenyek/hokiralyno/",
+      "kepForras": "kulturliget.hu",
+      "idopontok": [
+        "2027-01-10"
+      ],
+      "kep": "https://kulturliget.hu/wp-content/uploads/2026/11/1600x1066-hokiralyno-AKE-768x512.jpg"
+    },
+    {
+      "id": "kulturliget-kolompos",
+      "cim": "Kolompos táncház Manó Mozival",
+      "tipus": "zene",
+      "hely": "Erzsébetligeti Színház",
+      "terkep": "1165 Budapest, Hunyadvár utca 43/C",
+      "rovid": "Családi táncház a Kolompos együttessel.",
+      "link": "https://kulturliget.hu/esemenyek/kolompos-tanchaz-mano-mozival-0124/",
+      "kepForras": "kulturliget.hu",
+      "idopontok": [
+        "2027-01-24"
+      ],
+      "kep": "https://kulturliget.hu/wp-content/uploads/2026/11/1600x1066-kolompos-AKE-768x512.jpg"
+    },
+    {
+      "id": "gyermekvasut-nosztalgia",
+      "cim": "Nosztalgiavonatok a Gyermekvasúton",
+      "tipus": "hobbi",
+      "hely": "Gyermekvasút",
+      "terkep": "Gyermekvasút, Széchenyi-hegy, Budapest",
+      "rovid": "Hétvégi nosztalgiajáratok: január 2–3-án és 30-án gőzmozdony, 9–24. között Abamot motorvonat.",
+      "link": "https://gyermekvasut.hu/en/events/",
+      "ag": "Vasút",
+      "ar": "Külön jegy szükséges, csak készpénzzel",
+      "idopontok": [
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-30"
+      ]
+    },
+    {
+      "id": "fradi-vienna",
+      "cim": "FTC-Telekom – Vienna Capitals jégkorongmeccs",
+      "tipus": "sport",
+      "hely": "Tüskecsarnok",
+      "terkep": "Tüskecsarnok, Budapest",
+      "rovid": "Férfi jégkorongmérkőzés az ICEHL alapszakaszában.",
+      "link": "https://www.fradi.hu/en/ice-hockey",
+      "ag": "Jégkorong",
+      "idopontok": [
+        "2027-01-03 15:30"
+      ]
+    },
+    {
+      "id": "fradi-fehervar",
+      "cim": "FTC-Telekom – Hydro Fehérvár AV19 jégkorongmeccs",
+      "tipus": "sport",
+      "hely": "Tüskecsarnok",
+      "terkep": "Tüskecsarnok, Budapest",
+      "rovid": "Férfi jégkorongmérkőzés az ICEHL alapszakaszában.",
+      "link": "https://www.fradi.hu/en/ice-hockey",
+      "ag": "Jégkorong",
+      "idopontok": [
+        "2027-01-06 18:30"
+      ]
+    },
+    {
+      "id": "cirkusz-szulofoldem",
+      "cim": "Szülőföldem – Magyar artisták a porondon",
+      "tipus": "cirkusz",
+      "hely": "Fővárosi Nagycirkusz",
+      "terkep": "Fővárosi Nagycirkusz, Budapest",
+      "rovid": "Magyar artisták cirkuszi műsora.",
+      "link": "https://fnc.jegy.hu/program/szulofoldem-magyar-artistak-a-porondon-195146",
+      "idopontok": [
+        "2027-01-22 19:00",
+        "2027-01-23 11:00",
+        "2027-01-23 15:00",
+        "2027-01-24 11:00",
+        "2027-01-24 15:00",
+        "2027-01-30 11:00",
+        "2027-01-30 15:00"
+      ]
     }
   ]
 }
