@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-17",
+  "frissitve": "2027-01-02",
   "esemenyek": [
     {
       "id": "gombtanc",
@@ -14,21 +14,6 @@
       "megj": "Nem minden nap van előadás, az időpontokat a jegy.hu mutatja.",
       "link": "https://www.jegy.hu/program/gombtanc-globe-dance-195114",
       "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/195/114/gombtanc-globe-dance-474-279-293731.webp",
-      "kepForras": "jegy.hu"
-    },
-    {
-      "id": "kristaly",
-      "cim": "Recirquel: Kristály",
-      "tipus": "cirkusz",
-      "hely": "Millenáris, Üvegcsarnok",
-      "terkep": "1024 Budapest, Kis Rókus utca 16–20.",
-      "rovid": "Téli újcirkusz-mese a Millenárison, a Müpa szervezésében.",
-      "ar": "Többnyire 4 500–7 500 Ft",
-      "tol": "2026-12-04",
-      "ig": "2026-12-31",
-      "megj": "11, 13, 15, 17 vagy 19 órakor, naptól függően.",
-      "link": "https://www.jegy.hu/program/recirquel-kristaly-a-millenarison-teli-ujcirkusz-mese-140660",
-      "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/140/660/recirquel-kristaly-a-millenarison-teli-ujcirkusz-mese-474-279-297007.webp",
       "kepForras": "jegy.hu"
     },
     {
@@ -109,22 +94,6 @@
       "kepForras": "jegy.hu"
     },
     {
-      "id": "ujevi-koncert",
-      "cim": "Újévi koncert fiataloknak",
-      "tipus": "zene",
-      "hely": "Müpa, Bartók Béla Nemzeti Hangversenyterem",
-      "terkep": "1095 Budapest, Komor Marcell utca 1.",
-      "rovid": "Részletek Haydn A teremtés című művéből.",
-      "ar": "3 000–5 000 Ft",
-      "idopontok": [
-        "2027-01-01 16:00"
-      ],
-      "link": "https://mupa.hu/program/csaladi-es-ifjusagi-programok/ujevi-koncert-fiataloknak-2027-01-01_16-00-bbnh",
-      "kep": "https://mupa.hu/storage/media/111509/conversions/30120_ujevi_koncert_fiataloknak_270101_01-full-width-hero.webp",
-      "kepForras": "Müpa",
-      "kor": "12–16 év"
-    },
-    {
       "id": "kolibri-vilag",
       "cim": "A világ születése",
       "tipus": "szinhaz",
@@ -152,25 +121,6 @@
       "ig": "2027-03-30",
       "megj": "Nem minden nap van előadás, az időpontokat a jegyvásárlásnál látod.",
       "link": "https://azilluziomesterei.hu/budapest-2026/"
-    },
-    {
-      "id": "ugetoszilveszter",
-      "cim": "Ügetőszilveszter",
-      "tipus": "lovas",
-      "ag": "Ügető",
-      "hely": "Kincsem Park",
-      "terkep": "1101 Budapest, Albertirsai út 2-4.",
-      "rovid": "Az év utolsó napja a Kincsem Parkban ügető-, agár- és pónigalopp-futamokkal, tűzijátékkal.",
-      "leiras": "A program része a Lovaregyleti Díj és az Év Lovainak köszöntése, a nap tűzijátékkal zárul. Jegyek a cooltix.hu-n.",
-      "ar": "Felnőtt 8 900 Ft, diák 4 900 Ft, páros 12 900 Ft, 18 év alatt ingyenes",
-      "idopontok": [
-        "2026-12-31"
-      ],
-      "link": "https://kincsempark.hu/tippmix-ugetoszilveszter-2026/",
-      "kep": "https://kincsempark.hu/wp-content/uploads/2026/10/USZ_26_ONLINE.jpg",
-      "kepForras": "Kincsem Park",
-      "kint": true,
-      "unnep": "szilveszter"
     },
     {
       "id": "garden-of-lights",
@@ -228,20 +178,6 @@
       "link": "https://www.programturizmus.hu/ajanlat-magyar-nemzeti-galeria-idoszaki-kiallitasok-budapest.html"
     },
     {
-      "id": "dinoszauruszok-ttm",
-      "cim": "A dinoszauruszok kora Magyarországon",
-      "tipus": "kiallitas",
-      "hely": "Magyar Természettudományi Múzeum",
-      "terkep": "1083 Budapest, Ludovika tér 2–6.",
-      "rovid": "Magyar dinoszauruszleletek, teljes csontvázak és rekonstrukciók, interaktív technikával.",
-      "tol": "2026-01-01",
-      "ig": "2026-12-31",
-      "megj": "Állandó kiállítás.",
-      "link": "https://www.programturizmus.hu/ajanlat-dinoszauruszok-kiallitas.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/1085-dinoszauruszok-kiallitas.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
       "id": "kakaokoncert",
       "cim": "Kakaókoncert",
       "tipus": "zene",
@@ -289,76 +225,6 @@
       "link": "https://www.programturizmus.hu/ajanlat-csepel-jegpalya.html",
       "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/25400-csepel-jegpalya.jpg",
       "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "minipolisz",
-      "cim": "MiniPolisz",
-      "tipus": "kiallitas",
-      "hely": "MiniPolisz Budapest",
-      "terkep": "MiniPolisz, Király utca, Budapest",
-      "rovid": "Interaktív kiállítás gyerekeknek és családoknak a Király utcában, a Deák tér közelében.",
-      "ar": "3 700–17 450 Ft",
-      "tol": "2026-11-19",
-      "ig": "2026-12-31",
-      "megj": "Folyamatosan látogatható.",
-      "link": "https://www.programturizmus.hu/ajanlat-minipolisz-budapest.html",
-      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/program/gyerekprogramok/kiallitas-gyerekeknek/77/19859-minipolisz-budapest.jpg",
-      "kepForras": "programturizmus.hu"
-    },
-    {
-      "id": "kockaland-lego",
-      "cim": "KocKaland LEGO-élmény",
-      "tipus": "kiallitas",
-      "hely": "KocKaland",
-      "terkep": "1136 Budapest, Hegedűs Gyula utca 17.",
-      "rovid": "Fedett családi játszóház és kiállítás eredeti LEGO-kockákból, több mint félmillió elemmel.",
-      "leiras": "Nyitva szerdától péntekig 16–20 óráig, szombaton és vasárnap 10–20 óráig. Hétfőn és kedden egyéni látogatóknak zárva.",
-      "kor": "3 éves kortól, 14 év alatt felnőtt kísérettel",
-      "ar": "Kombinált jegy (kiállítás és játszóház, 2 óra) 3 490 Ft-tól",
-      "tol": "2026-06-04",
-      "ig": "2026-12-31",
-      "zarva": [
-        1,
-        2
-      ],
-      "megj": "Szerda–péntek 16–20, hétvégén 10–20 óra.",
-      "link": "https://budappest.com/budapest-events/kockaland-lego-experience-in-budapest-interactive-playhouse-and-exhibition/",
-      "kep": "https://budappest.com/wp-content/uploads/2026/06/kockaland-budapest.png",
-      "kepForras": "BudAppest"
-    },
-    {
-      "id": "advent-bazilika",
-      "cim": "Advent Bazilika",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "ikon": "christmas-tree",
-      "hely": "Szent István tér",
-      "terkep": "1051 Budapest, Szent István tér",
-      "rovid": "Kézműves vásár, adventi gyertyagyújtás és esti fényfestés a bazilika homlokzatán.",
-      "tol": "2026-11-13",
-      "ig": "2027-01-01",
-      "megj": "A homlokzati fényfestés 17:30-tól félóránként indul.",
-      "link": "https://www.timeout.com/hu/budapest/hirek/kiderult-mikor-nyit-a-ket-legnagyobb-karacsonyi-vasar-110426",
-      "kep": "https://media.timeout.com/images/106461122/image.jpg",
-      "kepForras": "Time Out",
-      "kint": true
-    },
-    {
-      "id": "vorosmarty-xmas",
-      "cim": "Vörösmarty Classic Xmas",
-      "tipus": "unnep",
-      "unnep": "advent",
-      "ikon": "christmas-tree",
-      "hely": "Vörösmarty tér",
-      "terkep": "1051 Budapest, Vörösmarty tér",
-      "rovid": "Karácsonyi vásár élő zenével és ingyenes kisvasúttal a gyerekeknek.",
-      "tol": "2026-11-13",
-      "ig": "2027-01-01",
-      "megj": "A kisvasút és a kézműves standok december 28-ig vannak.",
-      "link": "https://www.timeout.com/hu/budapest/hirek/kiderult-mikor-nyit-a-ket-legnagyobb-karacsonyi-vasar-110426",
-      "kep": "https://kep.cdn.index.hu/1/0/7258/72583/725839/72583951_5348215_c74acb3c7f4518a7515748a44b7a99a5_wm.jpg",
-      "kepForras": "We Love Budapest",
-      "kint": true
     },
     {
       "id": "varoshaza-telipark",
@@ -412,24 +278,6 @@
       "kepForras": "programturizmus.hu"
     },
     {
-      "id": "varosligeti-mujeg",
-      "cim": "Városligeti Műjégpálya",
-      "tipus": "sport",
-      "ag": "Korcsolya",
-      "hely": "Városligeti Műjégpálya",
-      "terkep": "1146 Budapest, Olof Palme sétány 5.",
-      "kint": true,
-      "rovid": "Megnyílt a Városligeti Műjégpálya 2026/27-es szezonja; december 6-án Mikulás-korcsolyázás, 18-án csúnyapulcsis korizás.",
-      "leiras": "Normál időszak: hétfő–csütörtök 9–13 és 17–21, péntek 9–13. Kiemelt időszak: péntek 13–21, szombat 10–14 és 16–21, vasárnap 10–14 és 16–20.",
-      "ar": "Normál időszak: felnőtt 3 500 Ft, diák 2 500 Ft; kiemelt időszak: felnőtt 4 500 Ft, diák 3 500 Ft",
-      "tol": "2026-11-20",
-      "ig": "2026-12-31",
-      "megj": "A szezon zárónapját a forrás nem közli.",
-      "link": "https://www.timeout.com/hu/budapest/hirek/penteken-nyit-budapest-egyik-legjobban-vart-jegpalyaja-a-varosligeti-mujegpalya-111926",
-      "kep": "https://media.timeout.com/images/106343558/image.jpg",
-      "kepForras": "Time Out"
-    },
-    {
       "id": "kolibri-bors",
       "cim": "Bors néni",
       "tipus": "szinhaz",
@@ -442,23 +290,6 @@
       ],
       "link": "https://www.jegy.hu/program/bors-neni-72262",
       "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/072/262/bors-neni-474-279-286554.webp",
-      "kepForras": "jegy.hu"
-    },
-    {
-      "id": "kolibri-szilveszter-80nap",
-      "cim": "Szilveszteri 80 nap alatt a Föld körül",
-      "tipus": "szinhaz",
-      "unnep": "szilveszter",
-      "hely": "Kolibri Színház",
-      "terkep": "1061 Budapest, Jókai tér 10.",
-      "rovid": "Szilveszteri előadás 10 órakor, utána 14 óráig gyerekbuli díszletbejárással, fotózással a szereplőkkel, játékokkal, koccintással.",
-      "leiras": "A jegyár az előadást és a teljes programot tartalmazza, vendéglátással együtt.",
-      "kor": "9 éves kortól",
-      "idopontok": [
-        "2026-12-31 10:00"
-      ],
-      "link": "https://www.jegy.hu/program/szilveszteri-80-nap-alatt-a-fold-korul-198606",
-      "kep": "https://pb2.programinfo.hu/imgs/system-4/program/000/198/606/szilveszteri-80-nap-alatt-a-fold-korul-474-279-300526.webp",
       "kepForras": "jegy.hu"
     },
     {
@@ -478,21 +309,139 @@
       "link": "https://www.programturizmus.hu/ajanlat-budapesti-fesztivalzenekar-koncertek.html"
     },
     {
-      "id": "zeneakademia-epulet",
-      "cim": "Zeneakadémia épületlátogatás",
+      "id": "mupa-farsang-minimatine",
+      "cim": "Farsangi minimatiné a Müpában",
       "tipus": "zene",
-      "ag": "Épületbejárás",
-      "hely": "Zeneakadémia",
-      "terkep": "1061 Budapest, Liszt Ferenc tér 8.",
-      "rovid": "Kb. 50 perces vezetett épületbejárás a Zeneakadémián, a végén hallgatói minikoncerttel.",
-      "leiras": "A pontos időpontokat a Zeneakadémia honlapja mutatja.",
-      "ar": "1 720–7 770 Ft, diákoknak 50% kedvezmény",
+      "rovid": "Farsangi családi koncert és zenés-táncos népszokás-mese kisebb gyerekeknek.",
+      "link": "https://www.programturizmus.hu/ajanlat-muveszetek-palotaja-farsang.html",
+      "unnep": "farsang",
+      "kor": "3–8 év",
       "idopontok": [
-        "2026-12-23",
-        "2026-12-28",
-        "2026-12-31"
+        "2027-01-09 10:30",
+        "2027-01-23 10:30"
       ],
-      "link": "https://www.programturizmus.hu/ajanlat-zeneakademia-epuletlatogatas.html"
+      "hely": "Müpa",
+      "terkep": "1095 Budapest, Komor Marcell utca 1."
+    },
+    {
+      "id": "varkert-pluss-farsang",
+      "cim": "Rutkai Bori Banda: Plüss farsang",
+      "tipus": "zene",
+      "rovid": "Bábos-zenés farsangi mulatság, a végén jelmezes felvonulással.",
+      "link": "https://www.programturizmus.hu/ajanlat-farsangi-program-budapest.html",
+      "unnep": "farsang",
+      "hely": "Várkert Bazár",
+      "terkep": "1013 Budapest, Ybl Miklós tér 2-6.",
+      "ar": "4 250 Ft",
+      "idopontok": [
+        "2027-01-24 11:00"
+      ]
+    },
+    {
+      "id": "varkert-szegeny-halasz",
+      "cim": "A szegény halász meg a túl sokra vágyó felesége",
+      "tipus": "szinhaz",
+      "rovid": "A Kabóca Bábszínház 45 perces marionettelőadása a farsangi családi napon.",
+      "link": "https://www.programturizmus.hu/ajanlat-farsangi-program-budapest.html",
+      "unnep": "farsang",
+      "hely": "Várkert Bazár",
+      "terkep": "1013 Budapest, Ybl Miklós tér 2-6.",
+      "ar": "4 250 Ft",
+      "kor": "4 éves kortól",
+      "idopontok": [
+        "2027-01-24 16:00"
+      ]
+    },
+    {
+      "id": "mupa-gyermektanchaz",
+      "cim": "Hetedhét táncház a Müpában",
+      "tipus": "zene",
+      "rovid": "Gyerektáncház mezőségi táncokkal és hegedűvel, mesékkel és játékokkal.",
+      "link": "https://www.programturizmus.hu/ajanlat-gyermektanchaz.html",
+      "idopontok": [
+        "2027-01-10 12:00"
+      ],
+      "hely": "Müpa",
+      "terkep": "1095 Budapest, Komor Marcell utca 1."
+    },
+    {
+      "id": "aprok-tanca",
+      "cim": "Aprók tánca gyerektáncház",
+      "tipus": "zene",
+      "rovid": "Gyerektáncház kézműves foglalkozással, hetente más népi hangszerrel.",
+      "link": "https://www.programturizmus.hu/ajanlat-aprok-tanca-gyerektanchaz-hagyomanyok-haza-budapest.html",
+      "hely": "Hagyományok Háza",
+      "terkep": "1011 Budapest, Corvin tér 8.",
+      "ar": "1 940 Ft (2 éves kortól)",
+      "idopontok": [
+        "2027-01-15",
+        "2027-01-22",
+        "2027-01-29"
+      ]
+    },
+    {
+      "id": "mng-szinezd-ujra",
+      "cim": "Színezd újra! múzeumi műhely",
+      "tipus": "hobbi",
+      "rovid": "Múzeumi alkotóműhely gyerekeknek a Magyar Nemzeti Galériában.",
+      "link": "https://www.programturizmus.hu/ajanlat-muzeumi-programok-gyerekeknek-magyar-nemzeti-galeria.html",
+      "ag": "Képzőművészet",
+      "hely": "Magyar Nemzeti Galéria",
+      "terkep": "1014 Budapest, Szent György tér 2.",
+      "ar": "2 500 Ft",
+      "kor": "6–12 év",
+      "idopontok": [
+        "2027-01-06 16:00"
+      ]
+    },
+    {
+      "id": "svabhegy-asztro-matine",
+      "cim": "Asztro-matiné a Svábhegyi Csillagvizsgálóban",
+      "tipus": "hobbi",
+      "rovid": "Csillagászati matiné gyerekeknek is: január 9-én a Naprendszerről, 16-án a meteoritokról.",
+      "link": "https://www.programturizmus.hu/ajanlat-svabhegyi-csillagvizsgalo-interaktiv-csillagaszati-elmenykozpont.html",
+      "kepForras": "programturizmus.hu",
+      "ag": "Csillagászat",
+      "hely": "Svábhegyi Csillagvizsgáló",
+      "terkep": "1121 Budapest, Konkoly Thege Miklós út 15-17.",
+      "idopontok": [
+        "2027-01-09 10:00",
+        "2027-01-09 13:00",
+        "2027-01-16 10:00"
+      ],
+      "kep": "https://cdn.programturizmus.hu/media/image/show/ajanlat/szabadido/termeszet-programok/csillagok/13/3557-svabhegyi-csillagvizsgalo-interaktiv-csillagaszati-elmenykozpont.jpg"
+    },
+    {
+      "id": "polaris-tavcsoves",
+      "cim": "Távcsöves esték a Polaris Csillagvizsgálóban",
+      "tipus": "hobbi",
+      "rovid": "Távcsöves bemutató, január 9-én előadás a változócsillagokról.",
+      "link": "https://www.programturizmus.hu/partner-polaris-csillagvizsgalo.html",
+      "kepForras": "programturizmus.hu",
+      "ag": "Csillagászat",
+      "hely": "Polaris Csillagvizsgáló",
+      "terkep": "1037 Budapest, Laborc utca 2/C",
+      "idopontok": [
+        "2027-01-05",
+        "2027-01-07",
+        "2027-01-09"
+      ],
+      "kep": "https://cdn.programturizmus.hu/media/image/show/partner/latnivalo/csillagda/28/7192-polaris-csillagvizsgalo.jpg"
+    },
+    {
+      "id": "minipolisz",
+      "cim": "MiniPolisz",
+      "tipus": "kiallitas",
+      "rovid": "Interaktív kiállítás gyerekeknek és családoknak a Király utcában.",
+      "link": "https://www.programturizmus.hu/ajanlat-minipolisz-budapest.html",
+      "kepForras": "programturizmus.hu",
+      "hely": "MiniPolisz Budapest",
+      "terkep": "MiniPolisz, Király utca, Budapest",
+      "ar": "3 700–17 450 Ft",
+      "tol": "2027-01-01",
+      "ig": "2027-12-31",
+      "megj": "Egész évben.",
+      "kep": "https://cdn.programturizmus.hu/media/image/list/ajanlat/program/gyerekprogramok/kiallitas-gyerekeknek/77/19859-minipolisz-budapest.jpg"
     }
   ]
 }
